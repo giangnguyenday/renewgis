@@ -1,0 +1,434 @@
+{
+  "status": "passed",
+  "passed": 24,
+  "total": 24,
+  "method": "Actual application requestJson/staticRaster code, real browser PNG ImageBitmap/canvas decoding, independently selected source-native raster values.",
+  "checks": [
+    {
+      "territory": "pre2025",
+      "layerId": "historical-landuse-zenodo",
+      "coordinates": [
+        106.88496410032938,
+        17.041944169831694
+      ],
+      "expectedValue": 8,
+      "tile": "0-2",
+      "tilePixel": [
+        311,
+        450
+      ],
+      "expectedStatus": "valid",
+      "actualValue": 8,
+      "actualStatus": "valid",
+      "passed": true
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "historical-landuse-zenodo",
+      "coordinates": [
+        106.93584422362156,
+        17.083699053620386
+      ],
+      "expectedValue": 5,
+      "tile": "0-2",
+      "tilePixel": [
+        495,
+        299
+      ],
+      "expectedStatus": "valid",
+      "actualValue": 5,
+      "actualStatus": "valid",
+      "passed": true
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "esa-worldcover",
+      "coordinates": [
+        106.973375,
+        17.131041666666665
+      ],
+      "expectedValue": 40,
+      "tile": "0-10",
+      "tilePixel": [
+        370,
+        425
+      ],
+      "expectedStatus": "valid",
+      "actualValue": 40,
+      "actualStatus": "valid",
+      "passed": true
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "esa-worldcover",
+      "coordinates": [
+        106.96879166666666,
+        17.13370833333333
+      ],
+      "expectedValue": 10,
+      "tile": "0-10",
+      "tilePixel": [
+        315,
+        393
+      ],
+      "expectedStatus": "valid",
+      "actualValue": 10,
+      "actualStatus": "valid",
+      "passed": true
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "jrc-water-occurrence",
+      "coordinates": [
+        106.88712500000017,
+        17.062624999999958
+      ],
+      "expectedValue": 0,
+      "tile": "0-2",
+      "tilePixel": [
+        461,
+        415
+      ],
+      "expectedStatus": "valid",
+      "actualValue": 0,
+      "actualStatus": "valid",
+      "passed": true
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "jrc-water-occurrence",
+      "coordinates": [
+        107.11312500000017,
+        17.013874999999956
+      ],
+      "expectedValue": 100,
+      "tile": "1-4",
+      "tilePixel": [
+        341,
+        98
+      ],
+      "expectedStatus": "valid",
+      "actualValue": 100,
+      "actualStatus": "valid",
+      "passed": true
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "jrc-water-transitions",
+      "coordinates": [
+        106.886875,
+        17.062625
+      ],
+      "expectedValue": 0,
+      "tile": "0-2",
+      "tilePixel": [
+        460,
+        415
+      ],
+      "expectedStatus": "valid",
+      "actualValue": 0,
+      "actualStatus": "valid",
+      "passed": true
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "jrc-water-transitions",
+      "coordinates": [
+        106.896625,
+        17.070375
+      ],
+      "expectedValue": 1,
+      "tile": "0-2",
+      "tilePixel": [
+        499,
+        384
+      ],
+      "expectedStatus": "valid",
+      "actualValue": 1,
+      "actualStatus": "valid",
+      "passed": true
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "jrc-tropical-moist-forest",
+      "coordinates": [
+        106.915643569573,
+        17.07935408661502
+      ],
+      "expectedValue": 10,
+      "tile": "0-2",
+      "tilePixel": [
+        459,
+        323
+      ],
+      "expectedStatus": "valid",
+      "actualValue": 10,
+      "actualStatus": "valid",
+      "passed": true
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "jrc-tropical-moist-forest",
+      "coordinates": [
+        106.92642335298244,
+        17.05078766058002
+      ],
+      "expectedValue": 70,
+      "tile": "0-2",
+      "tilePixel": [
+        499,
+        429
+      ],
+      "expectedStatus": "valid",
+      "actualValue": 70,
+      "actualStatus": "valid",
+      "passed": true
+    },
+    {
+      "territory": "post2025",
+      "layerId": "historical-landuse-zenodo",
+      "coordinates": [
+        105.84966420029721,
+        17.998158660833628
+      ],
+      "expectedValue": 5,
+      "tile": "0-1",
+      "tilePixel": [
+        362,
+        333
+      ],
+      "expectedStatus": "valid",
+      "actualValue": 5,
+      "actualStatus": "valid",
+      "passed": true
+    },
+    {
+      "territory": "post2025",
+      "layerId": "historical-landuse-zenodo",
+      "coordinates": [
+        106.46326742630453,
+        17.6807109350759
+      ],
+      "expectedValue": 8,
+      "tile": "2-6",
+      "tilePixel": [
+        21,
+        457
+      ],
+      "expectedStatus": "valid",
+      "actualValue": 8,
+      "actualStatus": "valid",
+      "passed": true
+    },
+    {
+      "territory": "post2025",
+      "layerId": "esa-worldcover",
+      "coordinates": [
+        105.81579166666667,
+        18.05404166666667
+      ],
+      "expectedValue": 10,
+      "tile": "0-4",
+      "tilePixel": [
+        445,
+        433
+      ],
+      "expectedStatus": "valid",
+      "actualValue": 10,
+      "actualStatus": "valid",
+      "passed": true
+    },
+    {
+      "territory": "post2025",
+      "layerId": "esa-worldcover",
+      "coordinates": [
+        105.823125,
+        18.054875000000003
+      ],
+      "expectedValue": 40,
+      "tile": "0-5",
+      "tilePixel": [
+        21,
+        423
+      ],
+      "expectedStatus": "valid",
+      "actualValue": 40,
+      "actualStatus": "valid",
+      "passed": true
+    },
+    {
+      "territory": "post2025",
+      "layerId": "jrc-water-occurrence",
+      "coordinates": [
+        105.73387500000017,
+        17.98112499999996
+      ],
+      "expectedValue": 0,
+      "tile": "0-0",
+      "tilePixel": [
+        503,
+        436
+      ],
+      "expectedStatus": "valid",
+      "actualValue": 0,
+      "actualStatus": "valid",
+      "passed": true
+    },
+    {
+      "territory": "post2025",
+      "layerId": "jrc-water-occurrence",
+      "coordinates": [
+        106.44762500000017,
+        17.875874999999958
+      ],
+      "expectedValue": 100,
+      "tile": "1-6",
+      "tilePixel": [
+        286,
+        345
+      ],
+      "expectedStatus": "valid",
+      "actualValue": 100,
+      "actualStatus": "valid",
+      "passed": true
+    },
+    {
+      "territory": "post2025",
+      "layerId": "jrc-water-transitions",
+      "coordinates": [
+        105.733875,
+        17.981125000000002
+      ],
+      "expectedValue": 0,
+      "tile": "0-0",
+      "tilePixel": [
+        503,
+        436
+      ],
+      "expectedStatus": "valid",
+      "actualValue": 0,
+      "actualStatus": "valid",
+      "passed": true
+    },
+    {
+      "territory": "post2025",
+      "layerId": "jrc-water-transitions",
+      "coordinates": [
+        105.848625,
+        17.977875
+      ],
+      "expectedValue": 1,
+      "tile": "0-1",
+      "tilePixel": [
+        450,
+        449
+      ],
+      "expectedStatus": "valid",
+      "actualValue": 1,
+      "actualStatus": "valid",
+      "passed": true
+    },
+    {
+      "territory": "post2025",
+      "layerId": "jrc-tropical-moist-forest",
+      "coordinates": [
+        105.65683436193633,
+        17.975693077109483
+      ],
+      "expectedValue": 10,
+      "tile": "0-0",
+      "tilePixel": [
+        181,
+        425
+      ],
+      "expectedStatus": "valid",
+      "actualValue": 10,
+      "actualStatus": "valid",
+      "passed": true
+    },
+    {
+      "territory": "post2025",
+      "layerId": "jrc-tropical-moist-forest",
+      "coordinates": [
+        105.74253364004133,
+        18.016386759480095
+      ],
+      "expectedValue": 70,
+      "tile": "0-0",
+      "tilePixel": [
+        499,
+        274
+      ],
+      "expectedStatus": "valid",
+      "actualValue": 70,
+      "actualStatus": "valid",
+      "passed": true
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "historical-landuse-zenodo",
+      "coordinates": [
+        107.04921841139218,
+        17.124900892590684
+      ],
+      "expectedValue": null,
+      "expectedStatus": "nodata",
+      "nativeSourceValue": 0,
+      "tile": "0-3",
+      "tilePixel": [
+        393,
+        150
+      ],
+      "insideProvince": true,
+      "actualValue": null,
+      "actualStatus": "nodata",
+      "passed": true
+    },
+    {
+      "territory": "post2025",
+      "layerId": "historical-landuse-zenodo",
+      "coordinates": [
+        105.64310196062733,
+        17.979631659417453
+      ],
+      "expectedValue": null,
+      "expectedStatus": "nodata",
+      "nativeSourceValue": 0,
+      "tile": "0-0",
+      "tilePixel": [
+        127,
+        400
+      ],
+      "insideProvince": true,
+      "actualValue": null,
+      "actualStatus": "nodata",
+      "passed": true
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "jrc-water-occurrence",
+      "coordinates": [
+        105,
+        16
+      ],
+      "expectedValue": null,
+      "expectedStatus": "outside_display_boundary",
+      "actualValue": null,
+      "actualStatus": "outside_display_boundary",
+      "passed": true
+    },
+    {
+      "territory": "post2025",
+      "layerId": "jrc-water-occurrence",
+      "coordinates": [
+        105,
+        16
+      ],
+      "expectedValue": null,
+      "expectedStatus": "outside_display_boundary",
+      "actualValue": null,
+      "actualStatus": "outside_display_boundary",
+      "passed": true
+    }
+  ]
+}

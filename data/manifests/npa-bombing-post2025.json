@@ -1,0 +1,897 @@
+{
+  "processingVersion": "npa-bombing-post2025-v1",
+  "preparedAt": "2026-11-26T05:25:19.893672+00:00",
+  "viewerUrl": "https://npaid.maps.arcgis.com/apps/webappviewer/index.html?id=7c53fbb7a9954abf8132dc904c4fad2e",
+  "viewerItemId": "7c53fbb7a9954abf8132dc904c4fad2e",
+  "northServiceUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73",
+  "northServiceItemId": "559be393df16484db61d0828d53d99a1",
+  "northServiceOwner": "ManHo854_npaid",
+  "northServiceEditingInfo": {
+    "lastEditDate": 1773213928319,
+    "schemaLastEditDate": 1773213928319,
+    "dataLastEditDate": 1683530816264
+  },
+  "northServiceMetadataDownload": {
+    "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73",
+    "params": {
+      "f": "json"
+    },
+    "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73?f=json",
+    "retrievedAt": "2026-11-26T05:24:20.824719+00:00",
+    "httpStatus": 200,
+    "bytes": 9581,
+    "sha256": "ba12d7075299b23d7b093815653d37fd35ff8d19e5225b972b8d50cbc397d7ff"
+  },
+  "northServiceItemDownload": {
+    "url": "https://npaid.maps.arcgis.com/sharing/rest/content/items/559be393df16484db61d0828d53d99a1",
+    "params": {
+      "f": "json"
+    },
+    "responseUrl": "https://npaid.maps.arcgis.com/sharing/rest/content/items/559be393df16484db61d0828d53d99a1?f=json",
+    "retrievedAt": "2026-11-26T05:24:21.686402+00:00",
+    "httpStatus": 200,
+    "bytes": 1265,
+    "sha256": "c3ee93c3f4e8f4742560a3cd1c510db3e66559a670998f83248577be73a698af"
+  },
+  "northLicenseInfo": "",
+  "northAccessInformation": "",
+  "southProvenance": "data/manifests/npa-bombing-quang-tri.json",
+  "southCanonicalSha256": "8d29278a469f1fdb87ffa4963cd1b1257e32d283362d7e6b920a33fa04763ab9",
+  "recordCount": 214450,
+  "southRecordCount": 133409,
+  "northRecordCount": 81041,
+  "stableIdentifier": "sqt:<original OBJECTID> or nqt:<original OBJECTID>",
+  "derivedAttribute": {
+    "source_service": "Exact source feature-service URL; added only to combined records"
+  },
+  "bounds": [
+    105.60969,
+    16.2725300000001,
+    107.41101,
+    18.10983
+  ],
+  "crs": "EPSG:4326",
+  "observationDateRange": [
+    "1965-09-30",
+    "1973-02-18"
+  ],
+  "recordsWithDates": 214450,
+  "recordsWithoutDates": 0,
+  "overviewGridCells": 10771,
+  "overviewGridCountSum": 214450,
+  "northDownloads": [
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 0,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=0&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:24.780791+00:00",
+      "httpStatus": 200,
+      "bytes": 841135,
+      "sha256": "643ada219ea8bbc84c8b5d4231fe5e52c96b28f3bce41ac2358c26cf3130ea09"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 2000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=2000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:25.241812+00:00",
+      "httpStatus": 200,
+      "bytes": 836968,
+      "sha256": "b1d19705bd806f1226b87fbd85531bc1fa09a0cb11c472d33298279dfd0bc947"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 4000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=4000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:25.240652+00:00",
+      "httpStatus": 200,
+      "bytes": 833791,
+      "sha256": "35eeadfa76e7f8a3b835d3fd9cb4854d581c40f8c0d8615a0c2b27befffc7cbd"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 6000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=6000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:25.240604+00:00",
+      "httpStatus": 200,
+      "bytes": 831783,
+      "sha256": "af37d5aa260fb0dfc86bb53431deb8968dcb65269dc83b1676bdcf16e6b5aa71"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 8000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=8000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:25.603125+00:00",
+      "httpStatus": 200,
+      "bytes": 832028,
+      "sha256": "d4b61c23305e88df30be6e9c4a5574cc1dee1f4ae4ad6b8709a36443bb88056d"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 10000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=10000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:26.123799+00:00",
+      "httpStatus": 200,
+      "bytes": 839472,
+      "sha256": "8bdba8c9a48268d2cb05b0e4f18a04e2cfff11e4bffe5c70b24d6966e5126819"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 12000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=12000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:26.083601+00:00",
+      "httpStatus": 200,
+      "bytes": 850047,
+      "sha256": "dda59a2643b9c23b8e38715705c1e471167182dd96238a74c19ca87ffa8e2ab0"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 14000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=14000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:26.124145+00:00",
+      "httpStatus": 200,
+      "bytes": 853895,
+      "sha256": "6f265310cbc5e09c2faa21b5a802a6f2a53a5d51c914c3cae8770f41f3c18be5"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 16000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=16000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:26.425175+00:00",
+      "httpStatus": 200,
+      "bytes": 856828,
+      "sha256": "9c6b4cb90a8ab60f964fb1863bce7199b758efdded8ea9301479aa836de93830"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 18000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=18000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:26.924590+00:00",
+      "httpStatus": 200,
+      "bytes": 864460,
+      "sha256": "e5addd01c4a0002800b6ce665ac20f6811486815d788e30f7c730157c3b78803"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 20000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=20000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:27.012266+00:00",
+      "httpStatus": 200,
+      "bytes": 871905,
+      "sha256": "d8a7a74e1b2f21d850f577c152be74da307772d895e66903a17fc5b514947a91"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 22000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=22000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:26.960228+00:00",
+      "httpStatus": 200,
+      "bytes": 871484,
+      "sha256": "f945cbae6d66300c0b715a5c44b8c1d20af5b8795d9d20d0e53b10276b076f53"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 24000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=24000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:27.262720+00:00",
+      "httpStatus": 200,
+      "bytes": 868206,
+      "sha256": "cb37ad29c2a70d31cc0ea5e3955cf5c59dd0fd21bf4a82afd9867ee724c52883"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 26000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=26000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:27.778462+00:00",
+      "httpStatus": 200,
+      "bytes": 866032,
+      "sha256": "064a1b787bebcd5e99bc24f82cfe6dcbb7d267a40cc6c0874cc20b82a63f410d"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 28000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=28000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:27.791304+00:00",
+      "httpStatus": 200,
+      "bytes": 869993,
+      "sha256": "e33653fb4bd88b165621dc7bb388beb42e4817e2e83ca781a666b68e6105f922"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 30000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=30000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:27.977522+00:00",
+      "httpStatus": 200,
+      "bytes": 870910,
+      "sha256": "a3d80348ae357f10f1450a0c7fb7c80e8da1695edceb20f11047e3db876d6e0a"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 32000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=32000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:28.169059+00:00",
+      "httpStatus": 200,
+      "bytes": 870806,
+      "sha256": "c7a784c80c82e814f5d746e94a8eec3b0359ccd58b4a92a15a8765ec67190510"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 34000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=34000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:28.705938+00:00",
+      "httpStatus": 200,
+      "bytes": 871314,
+      "sha256": "cc2d544d2e90981d02112cba1d7dafcae2f96c2db2f42a567394d5a4d4c18e8b"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 36000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=36000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:28.707235+00:00",
+      "httpStatus": 200,
+      "bytes": 868715,
+      "sha256": "cbf1d58110e59116e226b4c1c48bb12fe284ded600255276370fa6279da28acd"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 38000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=38000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:28.891389+00:00",
+      "httpStatus": 200,
+      "bytes": 868054,
+      "sha256": "c34938db13382d0202c9d191cca9e7925ea73787fb246645b971662dacbc58a7"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 40000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=40000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:29.009185+00:00",
+      "httpStatus": 200,
+      "bytes": 871159,
+      "sha256": "ba44a432fd039751ff062dc9ca9b3b40bd315bc0f13c73f0332b02879ad6ad03"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 42000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=42000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:29.749073+00:00",
+      "httpStatus": 200,
+      "bytes": 872516,
+      "sha256": "15cb3581b00bd0b941361e96525aff28043d2085369f7941400944062921fd2b"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 44000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=44000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:29.996128+00:00",
+      "httpStatus": 200,
+      "bytes": 863903,
+      "sha256": "d686b4f85bb70f7333f16fbe2c1f7b8bbaa3fed4a6ada99317b782180600963a"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 46000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=46000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:29.760054+00:00",
+      "httpStatus": 200,
+      "bytes": 864273,
+      "sha256": "92e60f2edfc3b48c390ec8075db592a47caba4b18798c506755c3d5e3b70bfa6"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 48000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=48000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:29.867501+00:00",
+      "httpStatus": 200,
+      "bytes": 866016,
+      "sha256": "4a5ed4bbe76ca10fcfc5fac1ee140e342f284de0b3aa9d691cee9e331ca9ef82"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 50000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=50000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:30.645948+00:00",
+      "httpStatus": 200,
+      "bytes": 863771,
+      "sha256": "c695122957d2b7ba092db344947030d02a300d6ec9376079610d0f53cd32b969"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 52000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=52000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:30.645147+00:00",
+      "httpStatus": 200,
+      "bytes": 865942,
+      "sha256": "0bfa87f66f36457b644bb5e4feec1347b9776e26d6cbc75d1882e40dc7597e7b"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 54000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=54000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:30.838211+00:00",
+      "httpStatus": 200,
+      "bytes": 868907,
+      "sha256": "a1fd251b09ad7e2787a73ea3e4282b3cc6e4724cb3283a0fb901aac86b1b3f3e"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 56000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=56000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:30.892038+00:00",
+      "httpStatus": 200,
+      "bytes": 863674,
+      "sha256": "87c2b0901f5627f7f986a18ed9ceb2cd0a82b155685656dcfc4912583aeb91df"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 58000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=58000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:31.523957+00:00",
+      "httpStatus": 200,
+      "bytes": 861263,
+      "sha256": "000b06f0771f86ed1488e061ac91fddcc41af6e6232a5da760577c48ed2bdfd3"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 60000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=60000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:31.522978+00:00",
+      "httpStatus": 200,
+      "bytes": 847241,
+      "sha256": "bcd989e8e6d3b8139a451326c27de135acce0489209bc8bb63489bb689365784"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 62000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=62000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:31.694322+00:00",
+      "httpStatus": 200,
+      "bytes": 834116,
+      "sha256": "70379fa90539f1fbbcc6a89a2c9978124f13c133a7088726d5c328a92bd7c645"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 64000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=64000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:31.742446+00:00",
+      "httpStatus": 200,
+      "bytes": 831216,
+      "sha256": "7baaaca63ca8779e9318ffa1013bc7d80bedd0c71bff21e35bc030ab740ce29e"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 66000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=66000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:32.405369+00:00",
+      "httpStatus": 200,
+      "bytes": 832782,
+      "sha256": "a6c9b3a1d3f919b5f66b5c88b79e32ee9ccb4f44bf8e9db2812b9845ecc93e38"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 68000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=68000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:32.405115+00:00",
+      "httpStatus": 200,
+      "bytes": 834581,
+      "sha256": "0a643bb378f3d494a78448e76daca38dd6a4289ebdb04b4f6e6f38a28e37de9a"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 70000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=70000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:32.559183+00:00",
+      "httpStatus": 200,
+      "bytes": 832826,
+      "sha256": "502fca2db5de0846e43b4ac49d6d14256c096c3fd8c897630d88fdf0cb440d39"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 72000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=72000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:32.699921+00:00",
+      "httpStatus": 200,
+      "bytes": 833209,
+      "sha256": "a39cfc07ae218267be808e3c76f9bd0671240ac0d5dd1846362a4d2136b0a1df"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 74000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=74000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:33.318529+00:00",
+      "httpStatus": 200,
+      "bytes": 839449,
+      "sha256": "b15443f670d4bd0a82f26f211d00dd96f86aec6a531b03ce0b65900888bec7fe"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 76000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=76000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:33.434245+00:00",
+      "httpStatus": 200,
+      "bytes": 833731,
+      "sha256": "8340c67a470608e23c67f820504df454ba163962cc26e710b654f11a6dbbe439"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 78000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=78000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:33.461111+00:00",
+      "httpStatus": 200,
+      "bytes": 834183,
+      "sha256": "9c28e6e22c701ca9c98298e6472fdaa5d4f3fe98fd97dbf2d8b4a7c5f11cc3dc"
+    },
+    {
+      "url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+      "params": {
+        "f": "geojson",
+        "where": "1=1",
+        "outFields": "*",
+        "outSR": "4326",
+        "returnGeometry": "true",
+        "orderByFields": "OBJECTID ASC",
+        "resultOffset": 80000,
+        "resultRecordCount": 2000
+      },
+      "responseUrl": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query?f=geojson&where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&orderByFields=OBJECTID+ASC&resultOffset=80000&resultRecordCount=2000",
+      "retrievedAt": "2026-11-26T05:24:33.433361+00:00",
+      "httpStatus": 200,
+      "bytes": 436694,
+      "sha256": "02599d487dfe4b61617eace88bd763beff6c4922365e71f386114720418cabe2"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "data/processed/npa-bombing-post2025.geojson",
+      "bytes": 120128278,
+      "sha256": "f7c2fa5cdb546489f1a8af9e82123a32d70e069efc0182b070643805d5d940a7"
+    },
+    {
+      "path": "data/processed/npa-bombing-post2025.npz",
+      "bytes": 1870262,
+      "sha256": "9bedbf6fe7aeaf02c35d668935e9b1c74760b14dfa4b1396fc16048edd474f4f"
+    },
+    {
+      "path": "data/derived/npa-bombing-post2025-grid.geojson",
+      "bytes": 3741691,
+      "sha256": "991bdb7dae36778d96e787084af1322c36a0d6d8d000f4cba82af0ef321b9bae"
+    }
+  ],
+  "territoryCoverage": {
+    "status": "extended",
+    "message": "Records from both former Quảng Trị and Quảng Bình are available. Recording completeness is not established."
+  },
+  "pre2025TerritoryCoverage": {
+    "status": "original",
+    "message": "Records from the former Quảng Trị service are available. Recording completeness is not established."
+  },
+  "layerOverride": {
+    "canonicalPath": "data/processed/npa-bombing-post2025.geojson",
+    "indexPath": "data/processed/npa-bombing-post2025.npz",
+    "arrayPath": "data/processed/npa-bombing-post2025.npz",
+    "bounds": [
+      105.60969,
+      16.2725300000001,
+      107.41101,
+      18.10983
+    ],
+    "featureCount": 214450,
+    "classField": "OBJECTID",
+    "checksum": "f7c2fa5cdb546489f1a8af9e82123a32d70e069efc0182b070643805d5d940a7",
+    "version": "npa-bombing-post2025-f7c2fa5cdb54",
+    "release_version": "Combined public source snapshots; north data edit 1683530816264",
+    "source_url": "https://npaid.maps.arcgis.com/apps/webappviewer/index.html?id=7c53fbb7a9954abf8132dc904c4fad2e",
+    "raw_asset_url": "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73/query",
+    "sourceServices": [
+      "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/US_Bombing_Data_QuangTri/FeatureServer/0",
+      "https://services1.arcgis.com/9pLtiug18wgR3gBR/arcgis/rest/services/QB_Bombing_Strike/FeatureServer/73"
+    ],
+    "publisher": "NPA / QTMAC public ArcGIS map",
+    "attribution": "NPA public ArcGIS viewer · original Quảng Trị and Quảng Bình bombing-record services",
+    "license": "Former Quảng Trị source: no explicit reuse license provided. Former Quảng Bình source: no explicit reuse license provided.",
+    "originalCRS": "EPSG:4326 (former Quảng Trị); EPSG:32648 (former Quảng Bình), exported as EPSG:4326",
+    "retrieved_at": "2026-11-26T05:24:33.461111+00:00",
+    "retrieval_date": "2026-11-26",
+    "observationDateRange": [
+      "1965-09-30",
+      "1973-02-18"
+    ],
+    "observation_period": "1965–1973",
+    "availableYears": [
+      1965,
+      1966,
+      1967,
+      1968,
+      1969,
+      1970,
+      1971,
+      1972,
+      1973
+    ],
+    "render": {
+      "type": "point-index",
+      "gridUrl": "/api/data/npa-bombing-post2025-grid.geojson",
+      "pointsUrl": "/api/points/npa-us-bombing-quang-tri/display",
+      "color": "#e60000",
+      "gridLabel": "Bombing records / 1 km cell",
+      "idField": "id"
+    },
+    "territoryCoverage": {
+      "status": "extended",
+      "message": "Records from both former Quảng Trị and Quảng Bình are available. Recording completeness is not established."
+    },
+    "description": "Historical U.S. bombing records for the former Quảng Trị and Quảng Bình territories, combined from the NPA public map. Select a record to see its date, aircraft, ordnance and target details.",
+    "limitations": [
+      "These are historical bombing records. They do not establish current explosive contamination, clearance or land safety.",
+      "Sources may contain overlapping records. The combined count is a count of source entries rather than unique bombing events or individual bombs.",
+      "The sources have separate identifiers and date values. All original attributes and timestamps are preserved.",
+      "The sources do not provide positional-accuracy estimates or a verified completeness boundary.",
+      "Local source snapshots are shown. Changes to either public service require refreshing its downloaded source."
+    ],
+    "processing_steps": [
+      "Verified all former Quảng Trị and Quảng Bình source identifiers and downloaded every northern-source result page.",
+      "Preserved all original attributes and exported point coordinates without clipping to a territory boundary.",
+      "Assigned composite IDs using the source region and original OBJECTID; added source_service to retain record provenance.",
+      "Built a combined coordinate index and 1 km count grid whose total equals the combined source-entry count."
+    ]
+  }
+}

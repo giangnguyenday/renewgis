@@ -1,0 +1,326 @@
+{
+  "createdAt": "2026-11-26T16:23:15.769140+00:00",
+  "method": "Independent local checks; acquisition code and server summary helpers were not imported. Full native pixels compared to retained source window; display reconstructed independently from canonical pixels and official QML.",
+  "externalAiCalls": 0,
+  "territories": {
+    "pre2025": {
+      "boundarySHA256": "76c18740ff3da427d2f0446516a1de651236fd5d5ef04f1a20b88ac2b2729631",
+      "nativeSHA256": "ddcc5701d3d0b741b8e2d1bad7e7432750ea77624c89b1cc03cba42a732227dd",
+      "displaySHA256": "c48238c86d60ebf11b139b525955c63f495d11dd71336b7fe26b08f804a4061c",
+      "allNativeProvincePixelsMatchRawWindow": true,
+      "outsideNativePixelsAllNoData0": true,
+      "nativeCrsGridShapeAndClassesMatch": true,
+      "insideProvincePixels": 5384167,
+      "validCoveragePercent": 100.0,
+      "nativeClassCounts": {
+        "10": 868209,
+        "20": 600773,
+        "30": 189412,
+        "41": 0,
+        "42": 6227,
+        "43": 622719,
+        "50": 21085,
+        "60": 163268,
+        "70": 2912474
+      },
+      "everyDisplayPixelMatchesOfficialPaletteAndNativeReprojection": true,
+      "displayExteriorAndNoDataTransparent": true,
+      "class70OpaqueWhiteAndValid": true,
+      "displayImageCoordinatesMatchProjection": true,
+      "displayValidPixels": 2887840
+    },
+    "post2025": {
+      "boundarySHA256": "32b0d7e3be0de7d80e7f5a5119669274e724a0656637706cde9b622a42cfccde",
+      "nativeSHA256": "4af611a01647bf68ae40ea0434c7dca4cdee1f463b2828b99ac83fa8cacac50a",
+      "displaySHA256": "842e087b1439882afbb22dec2818fdbd720dccaba754172d2b59918a217c86d4",
+      "allNativeProvincePixelsMatchRawWindow": true,
+      "outsideNativePixelsAllNoData0": true,
+      "nativeCrsGridShapeAndClassesMatch": true,
+      "insideProvincePixels": 14842173,
+      "validCoveragePercent": 100.0,
+      "nativeClassCounts": {
+        "10": 4622483,
+        "20": 2118110,
+        "30": 455402,
+        "41": 0,
+        "42": 21859,
+        "43": 1584438,
+        "50": 75791,
+        "60": 492693,
+        "70": 5471397
+      },
+      "everyDisplayPixelMatchesOfficialPaletteAndNativeReprojection": true,
+      "displayExteriorAndNoDataTransparent": true,
+      "class70OpaqueWhiteAndValid": true,
+      "displayImageCoordinatesMatchProjection": true,
+      "displayValidPixels": 1849884
+    }
+  },
+  "sourceVerification": {
+    "archiveSHA256": "5421fb4c8e527fb7f08cc0b3e0ac5ea65395c003fde58a1cc192c2461d0b42d5",
+    "allMetadataReceiptHashesMatch": true,
+    "officialSourcePrefixSHA256": "85ec97d1f65bb3e030a27594296ba7a9e623d3063413c8ad3aa174b4d981d45a",
+    "officialNativeBlocksRechecked": 24,
+    "officialNativePixelsRechecked": 1572864,
+    "officialPixelsDirectlyComparedToRetainedRegionalWindow": 1261067,
+    "officialFullGridMatchesArchive": true,
+    "wholeTileEqualityClaimed": false,
+    "officialQmlExactClasses": [
+      10,
+      20,
+      30,
+      41,
+      42,
+      43,
+      50,
+      60,
+      70
+    ]
+  },
+  "status": "passed",
+  "reviewedManifestSHA256": "b8844d3ca6fd674f139eb9de6c2543b10a9131e449843934a5fa90ffa23251a6",
+  "httpChecks": {
+    "inspectionChecks": [
+      {
+        "territory": "pre2025",
+        "value": 10,
+        "coordinates": [
+          106.95579826277314,
+          16.681041089636427
+        ],
+        "status": "valid",
+        "label": "Undisturbed tropical moist forest"
+      },
+      {
+        "territory": "pre2025",
+        "value": 20,
+        "coordinates": [
+          106.58686017558526,
+          16.68858693802303
+        ],
+        "status": "valid",
+        "label": "Degraded tropical moist forest"
+      },
+      {
+        "territory": "pre2025",
+        "value": 30,
+        "coordinates": [
+          106.76930800978994,
+          16.727933147467464
+        ],
+        "status": "valid",
+        "label": "Tropical moist forest regrowth"
+      },
+      {
+        "territory": "pre2025",
+        "value": 42,
+        "coordinates": [
+          107.03556866000297,
+          16.806086577185862
+        ],
+        "status": "valid",
+        "label": "Deforested Land - Forest converted to water"
+      },
+      {
+        "territory": "pre2025",
+        "value": 43,
+        "coordinates": [
+          106.83937660195126,
+          16.676998670857888
+        ],
+        "status": "valid",
+        "label": "Deforested Land - Forest converted to other land cover"
+      },
+      {
+        "territory": "pre2025",
+        "value": 50,
+        "coordinates": [
+          107.02290241449688,
+          16.74329433882591
+        ],
+        "status": "valid",
+        "label": "Ongoing deforestation or degradation (2023-2025)"
+      },
+      {
+        "territory": "pre2025",
+        "value": 60,
+        "coordinates": [
+          107.12207642186367,
+          16.7567690680877
+        ],
+        "status": "valid",
+        "label": "Permanent and seasonal water"
+      },
+      {
+        "territory": "pre2025",
+        "value": 70,
+        "coordinates": [
+          106.60249086152893,
+          16.76781834608237
+        ],
+        "status": "valid",
+        "label": "Other land cover (including afforestation)"
+      },
+      {
+        "territory": "pre2025",
+        "value": null,
+        "coordinates": [
+          105,
+          16
+        ],
+        "status": "outside_display_boundary"
+      },
+      {
+        "territory": "post2025",
+        "value": 10,
+        "coordinates": [
+          106.49496252201985,
+          17.404903545579938
+        ],
+        "status": "valid",
+        "label": "Undisturbed tropical moist forest"
+      },
+      {
+        "territory": "post2025",
+        "value": 20,
+        "coordinates": [
+          106.0737424852962,
+          17.39493224592621
+        ],
+        "status": "valid",
+        "label": "Degraded tropical moist forest"
+      },
+      {
+        "territory": "post2025",
+        "value": 30,
+        "coordinates": [
+          106.88060927349235,
+          17.153465097554882
+        ],
+        "status": "valid",
+        "label": "Tropical moist forest regrowth"
+      },
+      {
+        "territory": "post2025",
+        "value": 42,
+        "coordinates": [
+          106.61273165576792,
+          17.265844339598235
+        ],
+        "status": "valid",
+        "label": "Deforested Land - Forest converted to water"
+      },
+      {
+        "territory": "post2025",
+        "value": 43,
+        "coordinates": [
+          106.93289122302811,
+          17.177450115640873
+        ],
+        "status": "valid",
+        "label": "Deforested Land - Forest converted to other land cover"
+      },
+      {
+        "territory": "post2025",
+        "value": 50,
+        "coordinates": [
+          106.60464681821084,
+          17.311927913673568
+        ],
+        "status": "valid",
+        "label": "Ongoing deforestation or degradation (2023-2025)"
+      },
+      {
+        "territory": "post2025",
+        "value": 60,
+        "coordinates": [
+          106.60572479655178,
+          17.246979718631724
+        ],
+        "status": "valid",
+        "label": "Permanent and seasonal water"
+      },
+      {
+        "territory": "post2025",
+        "value": 70,
+        "coordinates": [
+          107.06925548315745,
+          17.044858779704832
+        ],
+        "status": "valid",
+        "label": "Other land cover (including afforestation)"
+      },
+      {
+        "territory": "post2025",
+        "value": null,
+        "coordinates": [
+          105,
+          16
+        ],
+        "status": "outside_display_boundary"
+      }
+    ],
+    "administrativeChecks": [
+      {
+        "territory": "pre2025",
+        "unitId": "pre2025:district:465",
+        "analysisId": "analysis-f2aa2247b32f02e21ae53ca5",
+        "researchLayerIds": [
+          "esa-worldcover",
+          "historical-landuse-zenodo",
+          "jrc-tropical-moist-forest",
+          "jrc-water-occurrence",
+          "jrc-water-transitions",
+          "npa-us-bombing-quang-tri",
+          "zenodo-crater-predictions"
+        ],
+        "allSevenSourcesIncluded": true,
+        "forest": {
+          "unit": {
+            "validPixels": 1341164,
+            "coveragePercent": 100.0,
+            "class70Pixels": 644171,
+            "allClassPixelsAndAreasMatchedNative": true
+          },
+          "province": {
+            "validPixels": 5384167,
+            "coveragePercent": 99.97468069367596,
+            "class70Pixels": 2912474,
+            "allClassPixelsAndAreasMatchedNative": true
+          }
+        }
+      },
+      {
+        "territory": "post2025",
+        "unitId": "post2025:commune:19138",
+        "analysisId": "analysis-4103d24f30638bb5747d1165",
+        "researchLayerIds": [
+          "esa-worldcover",
+          "historical-landuse-zenodo",
+          "jrc-tropical-moist-forest",
+          "jrc-water-occurrence",
+          "jrc-water-transitions",
+          "npa-us-bombing-quang-tri",
+          "zenodo-crater-predictions"
+        ],
+        "allSevenSourcesIncluded": true,
+        "forest": {
+          "unit": {
+            "validPixels": 423430,
+            "coveragePercent": 100.0,
+            "class70Pixels": 132287,
+            "allClassPixelsAndAreasMatchedNative": true
+          },
+          "province": {
+            "validPixels": 14842173,
+            "coveragePercent": 100.0,
+            "class70Pixels": 5471397,
+            "allClassPixelsAndAreasMatchedNative": true
+          }
+        }
+      }
+    ],
+    "externalAiCalls": 0,
+    "status": "passed"
+  }
+}

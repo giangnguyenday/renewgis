@@ -1,0 +1,57 @@
+{
+  "result": "passed",
+  "providerFeature": {
+    "shapeName": "Quảng Trị",
+    "shapeISO": "VN-25",
+    "shapeID": "63759600B21465540527765",
+    "shapeGroup": "VNM",
+    "shapeType": "ADM1"
+  },
+  "displayShape": [
+    2000,
+    1933
+  ],
+  "displayCrs": "EPSG:3857",
+  "maskPixelRule": "pixel center inside acquired province polygon; all_touched=false",
+  "transparentExteriorPixels": 1764812,
+  "paintedInteriorPixels": 2101188,
+  "missingInteriorPixels": 0,
+  "nativePixelProbes": 2500,
+  "nativeProbeClassCounts": {
+    "80": 63,
+    "30": 184,
+    "10": 1883,
+    "50": 77,
+    "60": 36,
+    "40": 257
+  },
+  "rawSourceCrs": "EPSG:4326",
+  "insideProvinceOutsideAnalyticalCropInspection": {
+    "coordinate": [
+      107.03223214921697,
+      17.045156322573014
+    ],
+    "classValue": 10
+  },
+  "outsideProvinceInspection": {
+    "layerId": "esa-worldcover",
+    "coordinates": [
+      106.52014284344502,
+      17.164201436223358
+    ],
+    "observationPeriod": "2021",
+    "unit": "categorical label",
+    "value": null,
+    "status": "outside_display_boundary",
+    "class": null,
+    "note": "This location is outside the province outline used to display this layer."
+  },
+  "canonicalSha256": {
+    "data/processed/worldcover.tif": "fd9a016c57e45f96d2abbcc98ab00cc11942e61ea1aee512232f26f38bcfb700",
+    "data/processed/coverage.geojson": "0b669a5e190c5c3ceacfd1743f8662675c4ec29db7149a8ba8a45fc428d8b211",
+    "data/processed/craters.npz": "11f9a02ded2b8bc8eebf832d34dc0e0de3e45164bf479f5374b481f2dfeadb51",
+    "data/processed/craters.geojson": "38ca3a05ffc55f7e8ddd2c92ba35e3211929d603789fb1d3887fddcf51534056"
+  },
+  "displayPngSha256": "da56edb1fcf4443e0cd4e77fc41eb821c70612c9a80b10201692a1c8a3f826f0",
+  "boundarySha256": "a55f70dff6dc754a3ab4b233014a8375753a3f3d1ca05be213bd6d7699f8c767"
+}

@@ -1,0 +1,162 @@
+{
+  "status": "passed",
+  "catalogues": 2,
+  "mapLayersPerTerritory": 8,
+  "nativePngHttpProbes": 22,
+  "checks": [
+    {
+      "territory": "pre2025",
+      "layerId": "historical-landuse-zenodo",
+      "expected": 8,
+      "observed": 8,
+      "passed": true
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "historical-landuse-zenodo",
+      "expected": 5,
+      "observed": 5,
+      "passed": true
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "esa-worldcover",
+      "expected": 40,
+      "observed": 40,
+      "passed": true
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "esa-worldcover",
+      "expected": 10,
+      "observed": 10,
+      "passed": true
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "jrc-water-occurrence",
+      "expected": 0,
+      "observed": 0,
+      "passed": true
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "jrc-water-occurrence",
+      "expected": 100,
+      "observed": 100,
+      "passed": true
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "jrc-water-transitions",
+      "expected": 0,
+      "observed": 0,
+      "passed": true
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "jrc-water-transitions",
+      "expected": 1,
+      "observed": 1,
+      "passed": true
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "jrc-tropical-moist-forest",
+      "expected": 10,
+      "observed": 10,
+      "passed": true
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "jrc-tropical-moist-forest",
+      "expected": 70,
+      "observed": 70,
+      "passed": true
+    },
+    {
+      "territory": "post2025",
+      "layerId": "historical-landuse-zenodo",
+      "expected": 5,
+      "observed": 5,
+      "passed": true
+    },
+    {
+      "territory": "post2025",
+      "layerId": "historical-landuse-zenodo",
+      "expected": 8,
+      "observed": 8,
+      "passed": true
+    },
+    {
+      "territory": "post2025",
+      "layerId": "esa-worldcover",
+      "expected": 10,
+      "observed": 10,
+      "passed": true
+    },
+    {
+      "territory": "post2025",
+      "layerId": "esa-worldcover",
+      "expected": 40,
+      "observed": 40,
+      "passed": true
+    },
+    {
+      "territory": "post2025",
+      "layerId": "jrc-water-occurrence",
+      "expected": 0,
+      "observed": 0,
+      "passed": true
+    },
+    {
+      "territory": "post2025",
+      "layerId": "jrc-water-occurrence",
+      "expected": 100,
+      "observed": 100,
+      "passed": true
+    },
+    {
+      "territory": "post2025",
+      "layerId": "jrc-water-transitions",
+      "expected": 0,
+      "observed": 0,
+      "passed": true
+    },
+    {
+      "territory": "post2025",
+      "layerId": "jrc-water-transitions",
+      "expected": 1,
+      "observed": 1,
+      "passed": true
+    },
+    {
+      "territory": "post2025",
+      "layerId": "jrc-tropical-moist-forest",
+      "expected": 10,
+      "observed": 10,
+      "passed": true
+    },
+    {
+      "territory": "post2025",
+      "layerId": "jrc-tropical-moist-forest",
+      "expected": 70,
+      "observed": 70,
+      "passed": true
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "historical-landuse-zenodo",
+      "expected": 0,
+      "observed": 0,
+      "passed": true
+    },
+    {
+      "territory": "post2025",
+      "layerId": "historical-landuse-zenodo",
+      "expected": 0,
+      "observed": 0,
+      "passed": true
+    }
+  ]
+}

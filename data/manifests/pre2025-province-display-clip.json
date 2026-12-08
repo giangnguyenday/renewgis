@@ -1,0 +1,118 @@
+{
+  "processingVersion": "pre2025-province-display-v1",
+  "preparedAt": "2026-11-05T11:16:30.506775+00:00",
+  "rawSource": "data/raw/ESA_WorldCover_10m_2021_v200_N15E105_Map.tif",
+  "rawSHA256": "0d7bd5dba168799d855ed149d3d45ad7f040145fa54e3df3556d94474510eaed",
+  "boundaryCollectionSHA256": "063de5623c512650f87c24376a3f66ec74c224042bece2cc72774e96f4b18c8a",
+  "geometrySHA256": "f1cbfab45a63a1e6004ba040f1e2315e9b4a651441ec95e86430898b732e2bfe",
+  "displaySHA256": "af09529f80016e2bd29e284461211aebd7e61b55a3bb82b4dd58ccf1d991401f",
+  "displayBounds": [
+    106.51429532100006,
+    16.30148951800004,
+    107.38928889400006,
+    17.16651407100005
+  ],
+  "imageCoordinates": [
+    [
+      106.51429532100006,
+      17.16651407100005
+    ],
+    [
+      107.38928889400006,
+      17.16651407100005
+    ],
+    [
+      107.38928889400006,
+      16.30148951800004
+    ],
+    [
+      106.51429532100006,
+      16.30148951800004
+    ]
+  ],
+  "displayCRS": "EPSG:3857",
+  "displayTransform": [
+    50.28592617126834,
+    0.0,
+    11857117.11733809,
+    0.0,
+    -50.27671501333988,
+    1940216.899932035
+  ],
+  "displayShape": [
+    2000,
+    1937
+  ],
+  "displayResampling": "nearest",
+  "maskPolicy": {
+    "geometry": "data/processed/quang-tri-pre2025-boundary.geojson",
+    "allTouched": false,
+    "pixelRule": "Pixel centre within union of ten government/OCHA 2020 districts and valid native land-cover class",
+    "outsideProvinceAlpha": 0,
+    "nodataAlpha": 0
+  },
+  "displayUrl": "/api/data/worldcover-quang-tri-pre2025.png",
+  "displayClip": {
+    "status": "ready",
+    "type": "province-boundary",
+    "boundaryName": "Quảng Trị province · pre-2025",
+    "boundaryId": "VNM-ADM2-81297802-derived-quang-tri",
+    "boundaryYear": "2020",
+    "boundaryUrl": "/api/data/quang-tri-pre2025-boundary.geojson",
+    "boundaryPath": "data/processed/quang-tri-pre2025-boundary.geojson",
+    "attribution": "OCHA ROAP / Government of Viet Nam (2020), via geoBoundaries; derived province outline; CC BY 3.0 IGO",
+    "geometrySHA256": "f1cbfab45a63a1e6004ba040f1e2315e9b4a651441ec95e86430898b732e2bfe",
+    "rawSourceSHA256": "0d7bd5dba168799d855ed149d3d45ad7f040145fa54e3df3556d94474510eaed",
+    "displaySHA256": "af09529f80016e2bd29e284461211aebd7e61b55a3bb82b4dd58ccf1d991401f",
+    "displayCRS": "EPSG:3857",
+    "resampling": "nearest",
+    "description": "Land cover clipped to a derived 2020 outline of pre-2025 Quảng Trị, including Cồn Cỏ. Historical imagery study coverage remains separate analytical metadata."
+  },
+  "provinceBoundary": {
+    "name": "Quảng Trị province · pre-2025",
+    "boundaryYear": "2020",
+    "boundaryId": "VNM-ADM2-81297802-derived-quang-tri",
+    "publisher": "OCHA ROAP / Government of Viet Nam, via geoBoundaries",
+    "source": "2020 district boundary geometries dissolved using official NSO province membership",
+    "sourceUrl": "https://www.geoboundaries.org/api/current/gbOpen/VNM/ADM2/",
+    "rawAssetUrl": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/9469f09/sourceData/gbOpen/VNM_ADM2.zip",
+    "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+    "attribution": "OCHA ROAP / Government of Viet Nam (2020), via geoBoundaries; derived province outline; CC BY 3.0 IGO",
+    "geojsonUrl": "/api/data/quang-tri-pre2025-boundary.geojson",
+    "canonicalPath": "data/processed/quang-tri-pre2025-boundary.geojson",
+    "bounds": [
+      106.51429532100008,
+      16.30148951800004,
+      107.38928889400006,
+      17.16651407100005
+    ],
+    "geometrySHA256": "f1cbfab45a63a1e6004ba040f1e2315e9b4a651441ec95e86430898b732e2bfe",
+    "rawSHA256": "063de5623c512650f87c24376a3f66ec74c224042bece2cc72774e96f4b18c8a",
+    "retrievedAt": "2026-11-05T11:16:29.341850+00:00",
+    "buildDate": "Pinned geoBoundaries source revision 9469f09",
+    "isStudyCoverage": false,
+    "derived": true,
+    "memberCount": 10,
+    "includesConCo": true,
+    "provenancePath": "data/manifests/quang-tri-pre2025-boundary.json",
+    "limitations": [
+      "A province outline derived from 2020 district polygons, not an original ADM1 record or survey-certified legal boundary.",
+      "More detailed source geometry is not itself a quantified guarantee of positional accuracy.",
+      "Canonical historical imagery coverage and analytical data are not replaced."
+    ]
+  },
+  "inspectionRasterPath": "data/raw/ESA_WorldCover_10m_2021_v200_N15E105_Map.tif",
+  "validInsideProvincePixels": 2001320,
+  "outsideProvincePixels": 1872680,
+  "nodataInsideProvincePixels": 0,
+  "visibleClassValues": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    80,
+    90
+  ]
+}

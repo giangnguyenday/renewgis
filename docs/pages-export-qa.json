@@ -1,0 +1,21 @@
+{
+  "checkedCatalogs": 2,
+  "checkedRasterTiles": 1465,
+  "checkedAdministrativeComparisons": 88,
+  "checkedNativeProbes": 23,
+  "privatePathMatches": 0,
+  "status": "passed",
+  "insideProvinceBorderCellProbe": {
+    "territory": "pre2025",
+    "layerId": "esa-worldcover",
+    "coordinates": [
+      106.98516220472908,
+      17.15901091178566
+    ],
+    "expectedValue": 30,
+    "expectedStatus": "valid",
+    "nativeCellCentreInsideProvince": false,
+    "pointInsideProvince": true,
+    "nativeSourceMatchesPublishedPng": true
+  }
+}

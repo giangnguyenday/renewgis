@@ -1,0 +1,58 @@
+{
+  "result": "passed",
+  "activeBoundary": "historical imagery study footprint",
+  "displayClipType": "study-boundary",
+  "maskGeometryMatchesDashedOutlineExactly": true,
+  "displayBoundaryPath": "data/derived/coverage.geojson",
+  "canonicalStudyBoundaryPath": "data/processed/coverage.geojson",
+  "displayShape": [
+    1472,
+    2000
+  ],
+  "displayCrs": "EPSG:3857",
+  "maskPixelRule": "pixel centre inside displayed historical study footprint; all_touched=false",
+  "actualInteriorHoleCount": 0,
+  "transparentExteriorPixels": 1018955,
+  "paintedInteriorPixels": 1925045,
+  "missingInteriorPixels": 0,
+  "nativePixelProbes": 2500,
+  "nativeProbeClassCounts": {
+    "10": 1915,
+    "40": 260,
+    "50": 50,
+    "80": 44,
+    "30": 196,
+    "60": 33,
+    "90": 2
+  },
+  "rawSourceCrs": "EPSG:4326",
+  "insideStudyInspection": {
+    "coordinate": [
+      106.9749014547106,
+      16.73727096080414
+    ],
+    "classValue": 10
+  },
+  "outsideStudyInspection": {
+    "layerId": "esa-worldcover",
+    "coordinates": [
+      106.51611181422486,
+      17.03268015352348
+    ],
+    "observationPeriod": "2021",
+    "unit": "categorical label",
+    "value": null,
+    "status": "outside_display_boundary",
+    "class": null,
+    "note": "This location is outside the historical imagery study area used to display this layer."
+  },
+  "canonicalSha256": {
+    "data/processed/worldcover.tif": "fd9a016c57e45f96d2abbcc98ab00cc11942e61ea1aee512232f26f38bcfb700",
+    "data/processed/coverage.geojson": "0b669a5e190c5c3ceacfd1743f8662675c4ec29db7149a8ba8a45fc428d8b211",
+    "data/processed/craters.npz": "11f9a02ded2b8bc8eebf832d34dc0e0de3e45164bf479f5374b481f2dfeadb51",
+    "data/processed/craters.geojson": "38ca3a05ffc55f7e8ddd2c92ba35e3211929d603789fb1d3887fddcf51534056"
+  },
+  "canonicalInputsUnchanged": true,
+  "displayPngSha256": "a2f64d9ec4e6d41642b22261b85b1959c66b700cde4963c784bf73930fb22f56",
+  "boundarySha256": "2dabba9eebfab6e2e509db49530fdc31618627a19978ac3517f310d3a972bc39"
+}

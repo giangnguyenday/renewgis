@@ -1,0 +1,132 @@
+{
+  "result": "passed",
+  "activeBoundary": "pre-2025 Quảng Trị province, source vintage 2020",
+  "sourceArchiveSha256": "063de5623c512650f87c24376a3f66ec74c224042bece2cc72774e96f4b18c8a",
+  "provinceCode": "45",
+  "membershipVerification": {
+    "yearbookUrl": "https://thongkequangtri.nso.gov.vn/storage/manager/niengiam_tk/THZ2Zmp-a36aa85d-74f9-4ce0-a7ee-0229422e90ff.pdf",
+    "yearbookPage": 29,
+    "asOf": "2024-12-31",
+    "codeTableUrl": "https://www.nso.gov.vn/wp-content/uploads/2023/05/Bao-cao-PTDB-nam-2022.pdf",
+    "codeTablePdfPage": 732
+  },
+  "members": [
+    {
+      "code": "461",
+      "name": "Thành phố Đông Hà",
+      "sourceName": "Dong Ha",
+      "sourceRow": 178
+    },
+    {
+      "code": "462",
+      "name": "Thị xã Quảng Trị",
+      "sourceName": "Quang Tri",
+      "sourceRow": 483
+    },
+    {
+      "code": "464",
+      "name": "Huyện Vĩnh Linh",
+      "sourceName": "Vinh Linh",
+      "sourceRow": 672
+    },
+    {
+      "code": "465",
+      "name": "Huyện Hướng Hóa",
+      "sourceName": "Huong Hoa",
+      "sourceRow": 272
+    },
+    {
+      "code": "466",
+      "name": "Huyện Gio Linh",
+      "sourceName": "Gio Linh",
+      "sourceRow": 213
+    },
+    {
+      "code": "467",
+      "name": "Huyện Đakrông",
+      "sourceName": "Da Krong",
+      "sourceRow": 140
+    },
+    {
+      "code": "468",
+      "name": "Huyện Cam Lộ",
+      "sourceName": "Cam Lo",
+      "sourceRow": 80
+    },
+    {
+      "code": "469",
+      "name": "Huyện Triệu Phong",
+      "sourceName": "Trieu Phong",
+      "sourceRow": 628
+    },
+    {
+      "code": "470",
+      "name": "Huyện Hải Lăng",
+      "sourceName": "Hai Lang",
+      "sourceRow": 237
+    },
+    {
+      "code": "471",
+      "name": "Huyện Cồn Cỏ",
+      "sourceName": "Con Co",
+      "sourceRow": 129
+    }
+  ],
+  "maskEqualsOriginalTenDistrictUnion": true,
+  "conCoPreserved": true,
+  "servedBoundaryAndImageMatchVerifiedArtifacts": true,
+  "actualPolygonPartCount": 2,
+  "actualInteriorHoleCount": 0,
+  "displayClipType": "province-boundary",
+  "displayBoundaryPath": "data/processed/quang-tri-pre2025-boundary.geojson",
+  "canonicalStudyBoundaryPath": "data/processed/coverage.geojson",
+  "displayShape": [
+    2000,
+    1937
+  ],
+  "displayCrs": "EPSG:3857",
+  "transparentExteriorPixels": 1872680,
+  "paintedInteriorPixels": 2001320,
+  "missingInteriorPixels": 0,
+  "paintedConCoPixels": 943,
+  "nativePixelProbes": 2500,
+  "nativeProbeClassCounts": {
+    "60": 28,
+    "50": 50,
+    "10": 1881,
+    "30": 197,
+    "40": 288,
+    "90": 3,
+    "80": 53
+  },
+  "rawSourceCrs": "EPSG:4326",
+  "insideProvinceOutsideAnalyticalCropInspection": {
+    "coordinate": [
+      107.04304079193268,
+      17.059681394525693
+    ],
+    "classValue": 10
+  },
+  "outsideProvinceInspection": {
+    "layerId": "esa-worldcover",
+    "coordinates": [
+      106.51452118408035,
+      17.166298309293076
+    ],
+    "observationPeriod": "2021",
+    "unit": "categorical label",
+    "value": null,
+    "status": "outside_display_boundary",
+    "class": null,
+    "note": "This location is outside Quảng Trị province · pre-2025."
+  },
+  "canonicalSha256": {
+    "data/processed/worldcover.tif": "fd9a016c57e45f96d2abbcc98ab00cc11942e61ea1aee512232f26f38bcfb700",
+    "data/processed/coverage.geojson": "0b669a5e190c5c3ceacfd1743f8662675c4ec29db7149a8ba8a45fc428d8b211",
+    "data/processed/craters.npz": "11f9a02ded2b8bc8eebf832d34dc0e0de3e45164bf479f5374b481f2dfeadb51",
+    "data/processed/craters.geojson": "38ca3a05ffc55f7e8ddd2c92ba35e3211929d603789fb1d3887fddcf51534056"
+  },
+  "canonicalInputsUnchanged": true,
+  "displayPngSha256": "af09529f80016e2bd29e284461211aebd7e61b55a3bb82b4dd58ccf1d991401f",
+  "boundarySha256": "f1cbfab45a63a1e6004ba040f1e2315e9b4a651441ec95e86430898b732e2bfe"
+}

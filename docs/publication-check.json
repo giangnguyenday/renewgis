@@ -1,0 +1,19 @@
+{
+  "outgoingFiles": 2362,
+  "textFilesChecked": 857,
+  "credentialPatternFindings": [],
+  "administrativeComparisons": 88,
+  "snapshotBytes": 132768320,
+  "note": "No credentials or personal filesystem paths were found. sourceProperties references occur only in local-server code and in the exporter code that removes them.",
+  "publicDataSensitiveFieldFindings": [],
+  "sourceCodeFieldReferences": [
+    {
+      "path": "scripts/export_github_pages.py",
+      "line": 49
+    },
+    {
+      "path": "server/administrative.py",
+      "line": 229
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "version": "quang-tri-pre2025-boundary-v1",
+  "preparedAt": "2026-11-05T11:19:07.936212+00:00",
+  "sourceUrl": "https://www.geoboundaries.org/api/current/gbOpen/VNM/ADM2/",
+  "sourceArchiveUrl": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/9469f09/sourceData/gbOpen/VNM_ADM2.zip",
+  "sourceDiscoveryUrl": "https://api.github.com/repos/wmgeolab/geoBoundaries/contents/sourceData/gbOpen/VNM_ADM2.zip?ref=9469f09",
+  "sourceArchive": "data/raw/geoboundaries/pre2025-2020/VNM_ADM2.zip",
+  "sourceSHA256": "063de5623c512650f87c24376a3f66ec74c224042bece2cc72774e96f4b18c8a",
+  "providerLfsSHA256Verified": true,
+  "sourceBytes": 12092925,
+  "retrievedAt": "2026-11-05T11:16:29.341850+00:00",
+  "retrievalBasis": "Recorded source HTTP receipt",
+  "sourceYear": "2020",
+  "sourceMetadata": "Boundary Representative of Year: 2020\r\nISO-3166-1 (Alpha-3): VNM\r\nBoundary Type: ADM2\r\nCanonical Boundary Type Name: District\r\nSource 1: OCHA ROAP\r\nSource 2: Government of Viet Nam\r\nRelease Type: gbOpen\r\nLicense: Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)\r\nLicense Notes:\r\nLicense Source: https://data.humdata.org/dataset/viet-nam-administrative-boundaries-polygon-polyline\r\nLink to Source Data: https://data.humdata.org/dataset/viet-nam-administrative-boundaries-polygon-polyline\r\nOther Notes:\r\n",
+  "sourceFeatureCount": 708,
+  "sourceOriginalFields": [
+    "Name",
+    "Level"
+  ],
+  "sourceCrs": "EPSG:4326",
+  "membershipSources": [
+    {
+      "url": "https://thongkequangtri.nso.gov.vn/storage/manager/niengiam_tk/THZ2Zmp-a36aa85d-74f9-4ce0-a7ee-0229422e90ff.pdf",
+      "title": "Quảng Trị Statistical Yearbook 2024",
+      "publisher": "Quảng Trị statistics office / National Statistics Office of Viet Nam",
+      "pdfPage": 29,
+      "pdfZeroBasedPage": 28,
+      "tableObservationDate": "2024-12-31",
+      "evidence": "Official table lists the same ten district-level units: eight districts, one town and one city."
+    },
+    {
+      "url": "https://www.nso.gov.vn/wp-content/uploads/2023/05/Bao-cao-PTDB-nam-2022.pdf",
+      "title": "NSO provincial statistical report (2022 publication)",
+      "pdfPage": 732,
+      "printedPage": 726,
+      "tableObservationYear": "2019",
+      "evidence": "Province code 45 lists district codes 461,462,464,465,466,467,468,469,470,471. Codes are independently joined membership metadata; the source shapefile itself has only Name and Level."
+    }
+  ],
+  "membershipSelection": "Exact unique source Name matches; official codes joined from independent NSO evidence, not claimed as original source fields",
+  "members": [
+    {
+      "sourceRow": 178,
+      "sourceName": "Dong Ha",
+      "nativeName": "Đông Hà",
+      "officialProvinceCode": "45",
+      "officialCode": "461",
+      "officialUnitType": "city",
+      "sourceAttributes": {
+        "Name": "Dong Ha",
+        "Level": "ADM2"
+      },
+      "coordinateCount": 925,
+      "geometryType": "Polygon",
+      "geometryWkbSHA256": "57a64974bf6a13267b6008ad6017814cbcfe6f4f78addf88f198dbe1d7651f58"
+    },
+    {
+      "sourceRow": 483,
+      "sourceName": "Quang Tri",
+      "nativeName": "Quảng Trị",
+      "officialProvinceCode": "45",
+      "officialCode": "462",
+      "officialUnitType": "town",
+      "sourceAttributes": {
+        "Name": "Quang Tri",
+        "Level": "ADM2"
+      },
+      "coordinateCount": 867,
+      "geometryType": "MultiPolygon",
+      "geometryWkbSHA256": "6309e16043ad219acdd5cb22155007bccab92eb5e849bad66bbb219bbf0fff83"
+    },
+    {
+      "sourceRow": 672,
+      "sourceName": "Vinh Linh",
+      "nativeName": "Vĩnh Linh",
+      "officialProvinceCode": "45",
+      "officialCode": "464",
+      "officialUnitType": "district",
+      "sourceAttributes": {
+        "Name": "Vinh Linh",
+        "Level": "ADM2"
+      },
+      "coordinateCount": 1653,
+      "geometryType": "Polygon",
+      "geometryWkbSHA256": "3928d9ba3e4e5853623f830605f81a33b0c88ec16bc954b581a42b9c535a8e5e"
+    },
+    {
+      "sourceRow": 272,
+      "sourceName": "Huong Hoa",
+      "nativeName": "Hướng Hóa",
+      "officialProvinceCode": "45",
+      "officialCode": "465",
+      "officialUnitType": "district",
+      "sourceAttributes": {
+        "Name": "Huong Hoa",
+        "Level": "ADM2"
+      },
+      "coordinateCount": 1570,
+      "geometryType": "Polygon",
+      "geometryWkbSHA256": "4229e8e8466a5f52cec5203025df6465e5962d389124d56f765c30ebe4e2ed99"
+    },
+    {
+      "sourceRow": 213,
+      "sourceName": "Gio Linh",
+      "nativeName": "Gio Linh",
+      "officialProvinceCode": "45",
+      "officialCode": "466",
+      "officialUnitType": "district",
+      "sourceAttributes": {
+        "Name": "Gio Linh",
+        "Level": "ADM2"
+      },
+      "coordinateCount": 2347,
+      "geometryType": "Polygon",
+      "geometryWkbSHA256": "b5eda096abecd434d9e09d3a752076381e08a3673af508331cabe07a732eb8f3"
+    },
+    {
+      "sourceRow": 140,
+      "sourceName": "Da Krong",
+      "nativeName": "Đakrông",
+      "officialProvinceCode": "45",
+      "officialCode": "467",
+      "officialUnitType": "district",
+      "sourceAttributes": {
+        "Name": "Da Krong",
+        "Level": "ADM2"
+      },
+      "coordinateCount": 2433,
+      "geometryType": "Polygon",
+      "geometryWkbSHA256": "30bba6e8a53899731dd7fc060761e9dba428a8984b465ea21176c870bc6689f3"
+    },
+    {
+      "sourceRow": 80,
+      "sourceName": "Cam Lo",
+      "nativeName": "Cam Lộ",
+      "officialProvinceCode": "45",
+      "officialCode": "468",
+      "officialUnitType": "district",
+      "sourceAttributes": {
+        "Name": "Cam Lo",
+        "Level": "ADM2"
+      },
+      "coordinateCount": 1868,
+      "geometryType": "Polygon",
+      "geometryWkbSHA256": "8af9a53336ada5e93e4ed1f1f2cc897c841df46fa5a50705b6e8791d8ce407e9"
+    },
+    {
+      "sourceRow": 628,
+      "sourceName": "Trieu Phong",
+      "nativeName": "Triệu Phong",
+      "officialProvinceCode": "45",
+      "officialCode": "469",
+      "officialUnitType": "district",
+      "sourceAttributes": {
+        "Name": "Trieu Phong",
+        "Level": "ADM2"
+      },
+      "coordinateCount": 1694,
+      "geometryType": "Polygon",
+      "geometryWkbSHA256": "1f2b424559cd3441e4478b19355401988710f6d3326ecc222d55516db881642d"
+    },
+    {
+      "sourceRow": 237,
+      "sourceName": "Hai Lang",
+      "nativeName": "Hải Lăng",
+      "officialProvinceCode": "45",
+      "officialCode": "470",
+      "officialUnitType": "district",
+      "sourceAttributes": {
+        "Name": "Hai Lang",
+        "Level": "ADM2"
+      },
+      "coordinateCount": 1451,
+      "geometryType": "Polygon",
+      "geometryWkbSHA256": "64c22027485726babe3ebe50b606d8c5b09bda89f44daa626ac15bbf87792f65"
+    },
+    {
+      "sourceRow": 129,
+      "sourceName": "Con Co",
+      "nativeName": "Cồn Cỏ",
+      "officialProvinceCode": "45",
+      "officialCode": "471",
+      "officialUnitType": "district",
+      "sourceAttributes": {
+        "Name": "Con Co",
+        "Level": "ADM2"
+      },
+      "coordinateCount": 85,
+      "geometryType": "Polygon",
+      "geometryWkbSHA256": "79710dea1afb710bb6b336ba9912c1acf54c871f9a7af12b17c82feb339759a4"
+    }
+  ],
+  "geometryPath": "data/processed/quang-tri-pre2025-boundary.geojson",
+  "geometrySHA256": "f1cbfab45a63a1e6004ba040f1e2315e9b4a651441ec95e86430898b732e2bfe",
+  "bounds": [
+    106.51429532100008,
+    16.30148951800004,
+    107.38928889400006,
+    17.16651407100005
+  ],
+  "geometryType": "MultiPolygon",
+  "polygonParts": 2,
+  "interiorHoles": 0,
+  "coordinateCount": 3198,
+  "areaUtm48nM2": 4614957177.069662,
+  "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+  "attribution": "OCHA ROAP / Government of Viet Nam (2020), via geoBoundaries; derived province outline; CC BY 3.0 IGO",
+  "limitations": [
+    "A province outline derived from 2020 district polygons, not an original ADM1 record or survey-certified legal boundary.",
+    "More detailed source geometry is not itself a quantified guarantee of positional accuracy.",
+    "Canonical historical imagery coverage and analytical data are not replaced."
+  ]
+}

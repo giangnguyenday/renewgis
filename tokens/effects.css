@@ -1,0 +1,39 @@
+/* RENEW — effects: elevation, glass, motion, hairlines.
+   Every value below appears verbatim in the source .fig. */
+:root{
+  /* Elevation. Only two drop shadows exist in the file; everything else is a
+     1px inset hairline or nothing at all. */
+  --shadow-sm:0px 2px 4px 0px rgba(0,0,0,0.1);   /* glass chrome, tooltips, tab pills */
+  --shadow-md:0px 4px 4px 0px rgba(0,0,0,0.25);  /* map location cards */
+  --shadow-none:none;
+
+  /* Hairlines. Drawn as inset box-shadows so they never affect layout. */
+  --hairline-subtle:inset 0 0 0 1px var(--color-border-subtle);
+  --hairline-primary:inset 0 0 0 1px var(--color-border-primary);
+  --hairline-secondary:inset 0 0 0 1px var(--color-border-secondary);
+  --hairline-half:inset 0 0 0 0.5px currentColor; /* @kind shadow */
+
+  /* Glass. Three blur radii, each paired with its own translucent fill. */
+  --blur-chrome:blur(24px); /* @kind other */
+  --blur-panel:blur(20px); /* @kind other */
+  --blur-tooltip:blur(100px); /* @kind other */
+  --glass-dark:rgba(10,10,10,0.3); /* @kind color */
+  --glass-dark-soft:rgba(64,64,64,0.3); /* @kind color */
+  --glass-light:rgba(212,212,212,0.5); /* @kind color */
+  --glass-light-soft:rgba(115,115,115,0.3);
+
+  /* Overlays / protection scrims (from the Alias collection). */
+  --scrim-image-text:var(--color-overlay-img-with-text); /* @kind color */
+  --scrim-dim:var(--color-overlay-overlay-dim);
+
+  /* Motion. The file is a scroll-and-timeline story: transitions are short,
+     eased-out, never bouncy. Hover = a 30% black wash over the same fill. */
+  --ease-out:cubic-bezier(0.22,0.61,0.36,1); /* @kind other */
+  --ease-in-out:cubic-bezier(0.4,0,0.2,1); /* @kind other */
+  --duration-instant:80ms; /* @kind other */
+  --duration-fast:160ms; /* @kind other */
+  --duration-base:240ms; /* @kind other */
+  --duration-slow:480ms; /* @kind other */
+  --duration-story:1200ms; /* @kind other */
+  --hover-wash:rgba(0,0,0,0.3); /* @kind color */
+}

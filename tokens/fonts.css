@@ -1,0 +1,21 @@
+/* RENEW — webfonts. Family names match the Figma source EXACTLY so materialized
+   components (which write fontFamily: "TCA Minhon NonCommercial" / "Inter" / "Crimson Pro")
+   resolve to the real faces.
+   "TCA Minhon NonCommercial" is the trial cut of the same typeface as "TCA Minhon Desktop 2";
+   both names are mapped to the licensed Desktop 2 binaries the user supplied. */
+
+@font-face{font-family:"TCA Minhon Desktop 2";src:url("../assets/fonts/TCAMinhonDesktop2-Regular.otf") format("opentype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"TCA Minhon Desktop 2";src:url("../assets/fonts/TCAMinhonDesktop2-Medium.otf") format("opentype");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"TCA Minhon Desktop 2";src:url("../assets/fonts/TCAMinhonDesktop2-SemiBold.otf") format("opentype");font-weight:600;font-style:normal;font-display:swap}
+
+@font-face{font-family:"TCA Minhon NonCommercial";src:url("../assets/fonts/TCAMinhonDesktop2-Regular.otf") format("opentype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"TCA Minhon NonCommercial";src:url("../assets/fonts/TCAMinhonDesktop2-Medium.otf") format("opentype");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"TCA Minhon NonCommercial";src:url("../assets/fonts/TCAMinhonDesktop2-SemiBold.otf") format("opentype");font-weight:600;font-style:normal;font-display:swap}
+/* No Light (300) binary was supplied; 320px/96px display Light usage falls back to Regular. */
+@font-face{font-family:"TCA Minhon NonCommercial";src:url("../assets/fonts/TCAMinhonDesktop2-Regular.otf") format("opentype");font-weight:300;font-style:normal;font-display:swap}
+
+@font-face{font-family:"Crimson Pro";src:url("../assets/fonts/CrimsonPro-Variable.ttf") format("truetype-variations");font-weight:200 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Crimson Pro";src:url("../assets/fonts/CrimsonPro-Italic-Variable.ttf") format("truetype-variations");font-weight:200 900;font-style:italic;font-display:swap}
+
+@font-face{font-family:"Inter";src:url("../assets/fonts/Inter-Variable.ttf") format("truetype-variations");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url("../assets/fonts/Inter-Italic-Variable.ttf") format("truetype-variations");font-weight:100 900;font-style:italic;font-display:swap}

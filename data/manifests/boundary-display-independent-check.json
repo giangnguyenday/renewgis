@@ -1,0 +1,137 @@
+{
+  "result": "passed",
+  "source": "GIS.vn public simplified display datasets",
+  "provinceGeometrySourceExact": true,
+  "providerSimplificationDisclosed": true,
+  "territories": {
+    "pre2025": {
+      "nationalProvinceCount": 63,
+      "provinceCode": "45",
+      "subdivisionCount": 10,
+      "labels": 10,
+      "lineFeatures": 8,
+      "conCoPreserved": true,
+      "eraIsolatedInspection": true,
+      "canonicalSHA256": "a7a2b51c35e790e0e17620266b725c483cc1298aa3fbe6ee091d623dead09f4c",
+      "rasters": {
+        "esa-worldcover": {
+          "displayShape": [
+            2400,
+            2322
+          ],
+          "boundarySHA256": "76c18740ff3da427d2f0446516a1de651236fd5d5ef04f1a20b88ac2b2729631",
+          "displaySHA256": "98177d90f711eefb72cf25b862a1e5a1b678842098ca203368df5fb025a328ab",
+          "transparentExteriorPixels": 2683998,
+          "paintedInteriorPixels": 2888802,
+          "paintedConCoPixels": 1364,
+          "nativePixelProbes": 256,
+          "nativeProbeClassCounts": {
+            "60": 2,
+            "10": 203,
+            "30": 20,
+            "50": 3,
+            "40": 24,
+            "80": 3,
+            "90": 1
+          },
+          "eraInspectionAndServingVerified": true,
+          "sharedLegendVerified": true,
+          "nativeClassesUnchanged": true,
+          "originalAlphaPreservedExactly": true
+        },
+        "historical-landuse-zenodo": {
+          "displayShape": [
+            2400,
+            2322
+          ],
+          "boundarySHA256": "76c18740ff3da427d2f0446516a1de651236fd5d5ef04f1a20b88ac2b2729631",
+          "displaySHA256": "2a2e5523b56a47c275b7d5ebb4fd78778bf259c265dea566c2df8b78c324ca27",
+          "transparentExteriorPixels": 2683998,
+          "paintedInteriorPixels": 2881249,
+          "paintedConCoPixels": 0,
+          "nativePixelProbes": 256,
+          "nativeProbeClassCounts": {
+            "14": 11,
+            "13": 28,
+            "5": 18,
+            "6": 194,
+            "8": 2,
+            "9": 1,
+            "12": 2
+          },
+          "eraInspectionAndServingVerified": true,
+          "sharedLegendVerified": true,
+          "nativeClassesUnchanged": true,
+          "originalAlphaPreservedExactly": true
+        }
+      }
+    },
+    "post2025": {
+      "nationalProvinceCount": 34,
+      "provinceCode": "44",
+      "subdivisionCount": 78,
+      "labels": 78,
+      "lineFeatures": 70,
+      "conCoPreserved": true,
+      "eraIsolatedInspection": true,
+      "canonicalSHA256": "98957c8e5127c33c40ae4eb024d0bd6cef0a9706b890a458f1637d7cdccddb45",
+      "rasters": {
+        "esa-worldcover": {
+          "displayShape": [
+            2400,
+            2281
+          ],
+          "boundarySHA256": "32b0d7e3be0de7d80e7f5a5119669274e724a0656637706cde9b622a42cfccde",
+          "displaySHA256": "891340994d3ac356db96246fff4b7a71ac7a03b1eda6cd6cc0293deeb1b037db",
+          "transparentExteriorPixels": 3624051,
+          "paintedInteriorPixels": 1850349,
+          "paintedConCoPixels": 325,
+          "nativePixelProbes": 256,
+          "nativeProbeClassCounts": {
+            "10": 203,
+            "30": 12,
+            "40": 26,
+            "50": 4,
+            "60": 4,
+            "80": 7
+          },
+          "eraInspectionAndServingVerified": true,
+          "sharedLegendVerified": true,
+          "nativeClassesUnchanged": true,
+          "originalAlphaPreservedExactly": true
+        },
+        "historical-landuse-zenodo": {
+          "displayShape": [
+            2400,
+            2281
+          ],
+          "boundarySHA256": "32b0d7e3be0de7d80e7f5a5119669274e724a0656637706cde9b622a42cfccde",
+          "displaySHA256": "2bb48f8329fc6b6dd6d92540165704d911b46b1b01b9498dcd2494391a78bab6",
+          "transparentExteriorPixels": 3624051,
+          "paintedInteriorPixels": 1845725,
+          "paintedConCoPixels": 0,
+          "nativePixelProbes": 256,
+          "nativeProbeClassCounts": {
+            "6": 207,
+            "5": 21,
+            "13": 15,
+            "12": 7,
+            "8": 2,
+            "14": 4
+          },
+          "eraInspectionAndServingVerified": true,
+          "sharedLegendVerified": true,
+          "nativeClassesUnchanged": true,
+          "originalAlphaPreservedExactly": true
+        }
+      }
+    }
+  },
+  "originalStudyInputsUnchanged": true,
+  "nativeRastersAndClassDefinitionsUnchanged": true,
+  "sharedLandcoverLegend": {
+    "version": "land-cover-comparison-v1",
+    "groups": 10,
+    "fourVariantsIdentical": true
+  }
+}

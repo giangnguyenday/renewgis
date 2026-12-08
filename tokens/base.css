@@ -1,0 +1,7 @@
+/* RENEW — minimal base layer. Nothing opinionated: components carry their own
+   geometry. This only makes a bare page match the product's default surface. */
+html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+body{margin:0;background:var(--color-surface-default);color:var(--color-text-primary);font-family:var(--font-ui);font-size:var(--type-ui-xs);line-height:var(--leading-ui)}
+a{color:var(--color-text-primary);text-decoration:none;border-bottom:1px solid var(--color-border-subtle);transition:color var(--duration-fast) var(--ease-out),border-color var(--duration-fast) var(--ease-out)}
+a:hover{color:var(--color-text-secondary);border-bottom-color:var(--color-border-secondary)}
+::selection{background:var(--color-neutral-300);color:var(--color-neutral-950)}

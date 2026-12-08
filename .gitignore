@@ -1,0 +1,36 @@
+.env
+.env.*
+!.env.example
+.venv/
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.tsbuildinfo
+.DS_Store
+data/raw/
+data/processed/
+data/derived/
+data/results/
+*.log
+
+# The active catalogue refers to local data assets; Pages has its own snapshot.
+data/manifest.json
+
+# Original website reference libraries and duplicate uploads stay in the local design folder.
+/ui_kits/
+/src/
+/uploads/
+/components/*
+!/components/brand/
+/components/brand/*
+!/components/brand/LogoRenewNegativeWhite.jsx
+!/components/brand/LogoRenewNegativeWhite.d.ts
+/assets/*
+!/assets/fonts/
+/index.html
+/styles.css
+/thumbnail.html
+/handoff/*
+!/handoff/source_catalog.seed.json

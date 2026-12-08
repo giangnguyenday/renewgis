@@ -1,0 +1,72 @@
+/* RENEW — typography tokens.
+   The Figma file defines NO named text styles; this scale is transcribed from the
+   font/size usage census in the source (METADATA "Fonts" + the frame JSX values).
+   Three families, three jobs:
+     – TCA Minhon  : the Vietnamese display serif. Editorial headlines, section titles,
+                     pull-quotes, the huge numbers in the data story.
+     – Crimson Pro : the Latin/bilingual editorial serif. English headings, long-form
+                     body copy in story pages, captions with a literary tone.
+     – Inter       : the instrument face. Every UI chrome label, chart tick, legend,
+                     button, tooltip. Almost always 8–16px, often uppercase + tracked.
+*/
+:root{
+  --font-display:"TCA Minhon NonCommercial","TCA Minhon Desktop 2",Georgia,"Times New Roman",serif;
+  --font-display-desktop:"TCA Minhon Desktop 2","TCA Minhon NonCommercial",Georgia,serif;
+  --font-serif:"Crimson Pro",Georgia,"Times New Roman",serif;
+  --font-ui:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --font-mono:Menlo,ui-monospace,SFMono-Regular,monospace;
+
+  --font-weight-light:300;
+  --font-weight-regular:400;
+  --font-weight-medium:500;
+  --font-weight-semibold:600;
+  --font-weight-bold:700;
+
+  /* Display — TCA Minhon. Sizes taken verbatim from the source. */
+  --type-display-mega:320px;   /* hero numeral, Nỗ lực rà phá */
+  --type-display-4xl:96px;
+  --type-display-3xl:72px;
+  --type-display-2xl:60px;
+  --type-display-xl:48px;
+  --type-display-lg:36px;
+  --type-display-md:32px;
+  --type-display-sm:24px;
+  --type-display-xs:20px;
+
+  /* Editorial — Crimson Pro */
+  --type-quote-6xl:100px;
+  --type-quote-4xl:48px;
+  --type-quote-2xl:36px;
+  --type-lede:30px;
+  --type-body-serif:24px;
+  --type-body-serif-sm:20px;
+  --type-caption-serif:16px;
+
+  /* UI — Inter */
+  --type-ui-xl:24px;
+  --type-ui-lg:20px;
+  --type-ui-md:16px;
+  --type-ui-base:15px;
+  --type-ui-sm:14px;
+  --type-ui-xs:12px;
+  --type-ui-2xs:10px;
+  --type-ui-3xs:8px;
+
+  /* Line heights as used in the file: UI text is set tight (1.33), editorial loose. */
+  --leading-tight:1.1;
+  --leading-ui:1.3333;
+  --leading-normal:1.4;
+  --leading-relaxed:1.5;
+
+  /* Uppercase micro-labels in the chrome carry positive tracking. */
+  --tracking-label:0.06em;
+  --tracking-normal:0;
+
+  /* Semantic aliases */
+  --text-hero:var(--type-display-2xl);
+  --text-section-title:var(--type-display-xl);
+  --text-subtitle:var(--type-display-sm);
+  --text-body:var(--type-body-serif);
+  --text-label:var(--type-ui-xs);
+  --text-micro:var(--type-ui-2xs);
+}

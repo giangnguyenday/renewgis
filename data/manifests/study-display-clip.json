@@ -1,0 +1,89 @@
+{
+  "processingVersion": "study-display-clip-v1",
+  "preparedAt": "2026-11-05T10:51:09.323256+00:00",
+  "rawSource": "data/raw/ESA_WorldCover_10m_2021_v200_N15E105_Map.tif",
+  "rawSHA256": "0d7bd5dba168799d855ed149d3d45ad7f040145fa54e3df3556d94474510eaed",
+  "geometrySHA256": "2dabba9eebfab6e2e509db49530fdc31618627a19978ac3517f310d3a972bc39",
+  "canonicalBoundarySHA256": "0b669a5e190c5c3ceacfd1743f8662675c4ec29db7149a8ba8a45fc428d8b211",
+  "displaySHA256": "a2f64d9ec4e6d41642b22261b85b1959c66b700cde4963c784bf73930fb22f56",
+  "displayBounds": [
+    106.51589355083738,
+    16.41732026701755,
+    107.38894710076268,
+    17.032888906901828
+  ],
+  "imageCoordinates": [
+    [
+      106.51589355083738,
+      17.032888906901828
+    ],
+    [
+      107.38894710076268,
+      17.032888906901828
+    ],
+    [
+      107.38894710076268,
+      16.41732026701755
+    ],
+    [
+      106.51589355083738,
+      16.41732026701755
+    ]
+  ],
+  "displayCRS": "EPSG:3857",
+  "displayTransform": [
+    48.59393830647227,
+    0.0,
+    11857295.03146975,
+    0.0,
+    -48.60875035213568,
+    1924653.8385140405
+  ],
+  "displayShape": [
+    1472,
+    2000
+  ],
+  "displayResampling": "nearest",
+  "displayUrl": "/api/data/worldcover-study-area.png",
+  "maskPolicy": {
+    "geometry": "data/derived/coverage.geojson",
+    "canonicalGeometry": "data/processed/coverage.geojson",
+    "displayGeometrySimplificationM": 30,
+    "allTouched": false,
+    "pixelRule": "Pixel centre inside the exact dashed display footprint and a documented nonzero WorldCover class",
+    "outsideStudyAlpha": 0,
+    "nodataAlpha": 0,
+    "sourceNodata": 0
+  },
+  "displayClip": {
+    "status": "ready",
+    "type": "study-boundary",
+    "boundaryName": "Historical imagery study area",
+    "boundaryId": "kh9-quang-tri-1973-valid-imagery",
+    "boundaryUrl": "/api/data/coverage.geojson",
+    "boundaryPath": "data/derived/coverage.geojson",
+    "canonicalBoundaryPath": "data/processed/coverage.geojson",
+    "geometrySHA256": "2dabba9eebfab6e2e509db49530fdc31618627a19978ac3517f310d3a972bc39",
+    "canonicalBoundarySHA256": "0b669a5e190c5c3ceacfd1743f8662675c4ec29db7149a8ba8a45fc428d8b211",
+    "attribution": "Published KH-9 imagery footprint, Barthelme et al. (2024), Zenodo 10629987, CC BY 4.0",
+    "rawSourceSHA256": "0d7bd5dba168799d855ed149d3d45ad7f040145fa54e3df3556d94474510eaed",
+    "displaySHA256": "a2f64d9ec4e6d41642b22261b85b1959c66b700cde4963c784bf73930fb22f56",
+    "displayCRS": "EPSG:3857",
+    "resampling": "nearest",
+    "description": "Land-cover display clipped to the same dashed historical-imagery study outline. This outline shows image coverage, not a province border."
+  },
+  "inspectionRasterPath": "data/raw/ESA_WorldCover_10m_2021_v200_N15E105_Map.tif",
+  "validInsideStudyPixels": 1925045,
+  "outsideStudyPixels": 1018955,
+  "nodataInsideStudyPixels": 0,
+  "visibleClassValues": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    80,
+    90
+  ]
+}

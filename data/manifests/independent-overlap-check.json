@@ -1,0 +1,27 @@
+{
+  "method": "Independent original Zenodo centroid coordinates, original EPSG:32648 footprint and original WorldCover tile pixel lookup; nearest categorical cell, no display assets",
+  "countInVerifiedFootprint": 442157,
+  "countOutsideVerifiedFootprint": 0,
+  "craterClasses": {
+    "1": 229467,
+    "2": 91112,
+    "3": 9645,
+    "4": 71364,
+    "5": 40569
+  },
+  "worldcoverClassCounts": {
+    "10": 318085,
+    "20": 16,
+    "30": 29538,
+    "40": 64827,
+    "50": 15679,
+    "60": 4097,
+    "80": 9624,
+    "90": 291
+  },
+  "missingLandcoverValues": 0,
+  "analyticalCropMatchesOriginalAtAllCentroids": true,
+  "canonicalIndexMatchesOriginalRowsAndValues": true,
+  "overviewCountSumMatchesOriginal": true,
+  "reproduce": ".venv/bin/python scripts/verify_data.py"
+}

@@ -1,0 +1,1153 @@
+{
+  "createdAt": "2026-11-26T16:13:58.810743+00:00",
+  "base": "http://127.0.0.1:8000",
+  "externalAiCalls": 0,
+  "inspections": [
+    {
+      "territory": "pre2025",
+      "layerId": "jrc-water-occurrence",
+      "expected": 0,
+      "coordinates": [
+        106.83587500000017,
+        16.743124999999957
+      ],
+      "response": {
+        "layerId": "jrc-water-occurrence",
+        "coordinates": [
+          106.83587500000017,
+          16.743124999999957
+        ],
+        "observationPeriod": "1984–2024",
+        "unit": "%",
+        "valueLabel": "Water detection frequency",
+        "valueMeaning": "Monthly-weighted long-term frequency of observed open surface water over 1984–2024.",
+        "rasterKind": "continuous",
+        "value": 0,
+        "status": "valid"
+      }
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "jrc-water-occurrence",
+      "expected": 100,
+      "coordinates": [
+        107.17562500000017,
+        16.897874999999956
+      ],
+      "response": {
+        "layerId": "jrc-water-occurrence",
+        "coordinates": [
+          107.17562500000017,
+          16.897874999999956
+        ],
+        "observationPeriod": "1984–2024",
+        "unit": "%",
+        "valueLabel": "Water detection frequency",
+        "valueMeaning": "Monthly-weighted long-term frequency of observed open surface water over 1984–2024.",
+        "rasterKind": "continuous",
+        "value": 100,
+        "status": "valid"
+      }
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "jrc-water-occurrence",
+      "expected": "outside_display_boundary",
+      "coordinates": [
+        105,
+        16
+      ],
+      "response": {
+        "layerId": "jrc-water-occurrence",
+        "coordinates": [
+          105.0,
+          16.0
+        ],
+        "observationPeriod": "1984–2024",
+        "unit": "%",
+        "valueLabel": "Water detection frequency",
+        "valueMeaning": "Monthly-weighted long-term frequency of observed open surface water over 1984–2024.",
+        "rasterKind": "continuous",
+        "value": null,
+        "status": "outside_display_boundary",
+        "note": "This location is outside Quảng Trị · pre-2025."
+      }
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "jrc-water-transitions",
+      "expected": 0,
+      "coordinates": [
+        107.131625,
+        16.743624999999998
+      ],
+      "response": {
+        "layerId": "jrc-water-transitions",
+        "coordinates": [
+          107.131625,
+          16.743624999999998
+        ],
+        "observationPeriod": "1984–2024",
+        "unit": "categorical label",
+        "value": 0,
+        "status": "valid",
+        "class": {
+          "value": 0,
+          "label": "Not water",
+          "color": "#ffffff"
+        }
+      }
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "jrc-water-transitions",
+      "expected": 1,
+      "coordinates": [
+        107.155625,
+        16.866625
+      ],
+      "response": {
+        "layerId": "jrc-water-transitions",
+        "coordinates": [
+          107.155625,
+          16.866625
+        ],
+        "observationPeriod": "1984–2024",
+        "unit": "categorical label",
+        "value": 1,
+        "status": "valid",
+        "class": {
+          "value": 1,
+          "label": "Permanent",
+          "color": "#0000dd"
+        }
+      }
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "jrc-water-transitions",
+      "expected": 10,
+      "coordinates": [
+        107.145125,
+        16.823375
+      ],
+      "response": {
+        "layerId": "jrc-water-transitions",
+        "coordinates": [
+          107.145125,
+          16.823375
+        ],
+        "observationPeriod": "1984–2024",
+        "unit": "categorical label",
+        "value": 10,
+        "status": "valid",
+        "class": {
+          "value": 10,
+          "label": "Ephemeral seasonal",
+          "color": "#c3c3c3"
+        }
+      }
+    },
+    {
+      "territory": "pre2025",
+      "layerId": "jrc-water-transitions",
+      "expected": "outside_display_boundary",
+      "coordinates": [
+        105,
+        16
+      ],
+      "response": {
+        "layerId": "jrc-water-transitions",
+        "coordinates": [
+          105.0,
+          16.0
+        ],
+        "observationPeriod": "1984–2024",
+        "unit": "categorical label",
+        "value": null,
+        "status": "outside_display_boundary",
+        "class": null,
+        "note": "This location is outside Quảng Trị · pre-2025."
+      }
+    },
+    {
+      "territory": "post2025",
+      "layerId": "jrc-water-occurrence",
+      "expected": 0,
+      "coordinates": [
+        106.63637500000017,
+        17.235874999999957
+      ],
+      "response": {
+        "layerId": "jrc-water-occurrence",
+        "coordinates": [
+          106.63637500000017,
+          17.235874999999957
+        ],
+        "observationPeriod": "1984–2024",
+        "unit": "%",
+        "valueLabel": "Water detection frequency",
+        "valueMeaning": "Monthly-weighted long-term frequency of observed open surface water over 1984–2024.",
+        "rasterKind": "continuous",
+        "value": 0,
+        "status": "valid"
+      }
+    },
+    {
+      "territory": "post2025",
+      "layerId": "jrc-water-occurrence",
+      "expected": 100,
+      "coordinates": [
+        107.18212500000017,
+        16.901874999999958
+      ],
+      "response": {
+        "layerId": "jrc-water-occurrence",
+        "coordinates": [
+          107.18212500000017,
+          16.901874999999958
+        ],
+        "observationPeriod": "1984–2024",
+        "unit": "%",
+        "valueLabel": "Water detection frequency",
+        "valueMeaning": "Monthly-weighted long-term frequency of observed open surface water over 1984–2024.",
+        "rasterKind": "continuous",
+        "value": 100,
+        "status": "valid"
+      }
+    },
+    {
+      "territory": "post2025",
+      "layerId": "jrc-water-occurrence",
+      "expected": "outside_display_boundary",
+      "coordinates": [
+        105,
+        16
+      ],
+      "response": {
+        "layerId": "jrc-water-occurrence",
+        "coordinates": [
+          105.0,
+          16.0
+        ],
+        "observationPeriod": "1984–2024",
+        "unit": "%",
+        "valueLabel": "Water detection frequency",
+        "valueMeaning": "Monthly-weighted long-term frequency of observed open surface water over 1984–2024.",
+        "rasterKind": "continuous",
+        "value": null,
+        "status": "outside_display_boundary",
+        "note": "This location is outside Quảng Trị · post-2025."
+      }
+    },
+    {
+      "territory": "post2025",
+      "layerId": "jrc-water-transitions",
+      "expected": 0,
+      "coordinates": [
+        106.659625,
+        17.236125
+      ],
+      "response": {
+        "layerId": "jrc-water-transitions",
+        "coordinates": [
+          106.659625,
+          17.236125
+        ],
+        "observationPeriod": "1984–2024",
+        "unit": "categorical label",
+        "value": 0,
+        "status": "valid",
+        "class": {
+          "value": 0,
+          "label": "Not water",
+          "color": "#ffffff"
+        }
+      }
+    },
+    {
+      "territory": "post2025",
+      "layerId": "jrc-water-transitions",
+      "expected": 1,
+      "coordinates": [
+        106.633875,
+        17.392875
+      ],
+      "response": {
+        "layerId": "jrc-water-transitions",
+        "coordinates": [
+          106.633875,
+          17.392875
+        ],
+        "observationPeriod": "1984–2024",
+        "unit": "categorical label",
+        "value": 1,
+        "status": "valid",
+        "class": {
+          "value": 1,
+          "label": "Permanent",
+          "color": "#0000dd"
+        }
+      }
+    },
+    {
+      "territory": "post2025",
+      "layerId": "jrc-water-transitions",
+      "expected": 10,
+      "coordinates": [
+        106.74787500000001,
+        17.314125
+      ],
+      "response": {
+        "layerId": "jrc-water-transitions",
+        "coordinates": [
+          106.74787500000001,
+          17.314125
+        ],
+        "observationPeriod": "1984–2024",
+        "unit": "categorical label",
+        "value": 10,
+        "status": "valid",
+        "class": {
+          "value": 10,
+          "label": "Ephemeral seasonal",
+          "color": "#c3c3c3"
+        }
+      }
+    },
+    {
+      "territory": "post2025",
+      "layerId": "jrc-water-transitions",
+      "expected": "outside_display_boundary",
+      "coordinates": [
+        105,
+        16
+      ],
+      "response": {
+        "layerId": "jrc-water-transitions",
+        "coordinates": [
+          105.0,
+          16.0
+        ],
+        "observationPeriod": "1984–2024",
+        "unit": "categorical label",
+        "value": null,
+        "status": "outside_display_boundary",
+        "class": null,
+        "note": "This location is outside Quảng Trị · post-2025."
+      }
+    }
+  ],
+  "administrativeComparisons": [
+    {
+      "territory": "pre2025",
+      "unitId": "pre2025:district:465",
+      "analysisId": "analysis-e2f9f1d60d6b5a6c7a88c0d9",
+      "layers": {
+        "jrc-water-occurrence": {
+          "unit": {
+            "expectedNative": {
+              "validPixels": 1558491,
+              "nodataPixels": 0,
+              "areaKm2": 1149.6324284840036,
+              "mean": 0.4804507608829963,
+              "min": 0,
+              "max": 95,
+              "zeroPixels": 1540430,
+              "nonZeroMean": 41.4489176261077
+            },
+            "apiSummary": {
+              "mean": 0.48045076088298005,
+              "min": 0.0,
+              "max": 95.0,
+              "unit": "%",
+              "coveragePercent": 100.0,
+              "validPixels": 1558491,
+              "nodataPixels": 0,
+              "invalidValuePixels": 0,
+              "areaKm2": 1149.6324284840034,
+              "validAreaKm2": 1149.6324284840034,
+              "status": "available",
+              "notes": [
+                "Monthly-weighted long-term frequency of observed open surface water over 1984–2024.",
+                "The mean is weighted by the native pixel area and includes valid zero values.",
+                "Coverage is the geometric source overlap times the native valid-pixel fraction. Nodata and out-of-range values are excluded.",
+                "Water occurrence describes detection frequency across the source time series, not a current water level or the share of this area covered by water on a particular date. Valid pixels where water was never detected remain in the mean."
+              ]
+            },
+            "matched": true
+          },
+          "province": {
+            "expectedNative": {
+              "validPixels": 6256547,
+              "nodataPixels": 0,
+              "areaKm2": 4614.2564286239985,
+              "mean": 1.6154303082755048,
+              "min": 0,
+              "max": 100,
+              "zeroPixels": 5968640,
+              "nonZeroMean": 35.11894323117027
+            },
+            "apiSummary": {
+              "mean": 1.6154303082755046,
+              "min": 0.0,
+              "max": 100.0,
+              "unit": "%",
+              "coveragePercent": 100.0,
+              "validPixels": 6256547,
+              "nodataPixels": 0,
+              "invalidValuePixels": 0,
+              "areaKm2": 4614.2564286239985,
+              "validAreaKm2": 4614.2564286239985,
+              "status": "available",
+              "notes": [
+                "Monthly-weighted long-term frequency of observed open surface water over 1984–2024.",
+                "The mean is weighted by the native pixel area and includes valid zero values.",
+                "Coverage is the geometric source overlap times the native valid-pixel fraction. Nodata and out-of-range values are excluded.",
+                "Water occurrence describes detection frequency across the source time series, not a current water level or the share of this area covered by water on a particular date. Valid pixels where water was never detected remain in the mean."
+              ]
+            },
+            "matched": true
+          }
+        },
+        "jrc-water-transitions": {
+          "unit": {
+            "expectedNative": {
+              "validPixels": 1558491,
+              "nodataPixels": 0,
+              "areaKm2": 1149.6324284840027,
+              "classes": {
+                "0": {
+                  "pixels": 1540428,
+                  "areaKm2": 1136.3050388942102
+                },
+                "1": {
+                  "pixels": 749,
+                  "areaKm2": 0.5530522173147351
+                },
+                "2": {
+                  "pixels": 9310,
+                  "areaKm2": 6.868108701447636
+                },
+                "3": {
+                  "pixels": 78,
+                  "areaKm2": 0.057578022276327016
+                },
+                "4": {
+                  "pixels": 670,
+                  "areaKm2": 0.49473870252381263
+                },
+                "5": {
+                  "pixels": 4625,
+                  "areaKm2": 3.412274244298905
+                },
+                "6": {
+                  "pixels": 322,
+                  "areaKm2": 0.23766079237031937
+                },
+                "7": {
+                  "pixels": 387,
+                  "areaKm2": 0.28572468736096474
+                },
+                "8": {
+                  "pixels": 295,
+                  "areaKm2": 0.2178219116111025
+                },
+                "9": {
+                  "pixels": 53,
+                  "areaKm2": 0.03911787922635675
+                },
+                "10": {
+                  "pixels": 1574,
+                  "areaKm2": 1.1613124313626513
+                }
+              }
+            },
+            "apiSummary": {
+              "areaKm2": 1149.6324284840002,
+              "coveragePercent": 100.0,
+              "validPixels": 1558491,
+              "nodataPixels": 0,
+              "unknownClassPixels": 0,
+              "classes": [
+                {
+                  "value": 0,
+                  "label": "Not water",
+                  "color": "#ffffff",
+                  "areaKm2": 1136.3050388942077,
+                  "sharePercent": 98.84072602167572,
+                  "pixels": 1540428
+                },
+                {
+                  "value": 1,
+                  "label": "Permanent",
+                  "color": "#0000dd",
+                  "areaKm2": 0.5530522173147873,
+                  "sharePercent": 0.04810687343293606,
+                  "pixels": 749
+                },
+                {
+                  "value": 2,
+                  "label": "New permanent",
+                  "color": "#22b14c",
+                  "areaKm2": 6.868108701447681,
+                  "sharePercent": 0.5974177947036978,
+                  "pixels": 9310
+                },
+                {
+                  "value": 3,
+                  "label": "Lost permanent",
+                  "color": "#d12d3e",
+                  "areaKm2": 0.057578022276364264,
+                  "sharePercent": 0.005008385362988706,
+                  "pixels": 78
+                },
+                {
+                  "value": 4,
+                  "label": "Seasonal",
+                  "color": "#99d9ea",
+                  "areaKm2": 0.4947387025235966,
+                  "sharePercent": 0.04303451175050792,
+                  "pixels": 670
+                },
+                {
+                  "value": 5,
+                  "label": "New seasonal",
+                  "color": "#b5e61d",
+                  "areaKm2": 3.41227424429895,
+                  "sharePercent": 0.2968143695110145,
+                  "pixels": 4625
+                },
+                {
+                  "value": 6,
+                  "label": "Lost seasonal",
+                  "color": "#e6a1aa",
+                  "areaKm2": 0.23766079237037896,
+                  "sharePercent": 0.02067276344003083,
+                  "pixels": 322
+                },
+                {
+                  "value": 7,
+                  "label": "Seasonal to permanent",
+                  "color": "#ff7f27",
+                  "areaKm2": 0.28572468736086787,
+                  "sharePercent": 0.02485356886962974,
+                  "pixels": 387
+                },
+                {
+                  "value": 8,
+                  "label": "Permanent to seasonal",
+                  "color": "#ffc90e",
+                  "areaKm2": 0.21782191161109507,
+                  "sharePercent": 0.018947091802058242,
+                  "pixels": 295
+                },
+                {
+                  "value": 9,
+                  "label": "Ephemeral permanent",
+                  "color": "#7f7f7f",
+                  "areaKm2": 0.03911787922650576,
+                  "sharePercent": 0.003402642293075345,
+                  "pixels": 53
+                },
+                {
+                  "value": 10,
+                  "label": "Ephemeral seasonal",
+                  "color": "#c3c3c3",
+                  "areaKm2": 1.1613124313622416,
+                  "sharePercent": 0.10101597715833778,
+                  "pixels": 1574
+                }
+              ],
+              "status": "available",
+              "notes": [
+                "Class shares use only the area with valid labels in this same source.",
+                "Coverage uses valid native pixel area divided by the selected polygon area; border pixels use their centres."
+              ]
+            },
+            "matched": true
+          },
+          "province": {
+            "expectedNative": {
+              "validPixels": 6256547,
+              "nodataPixels": 0,
+              "areaKm2": 4614.256428623999,
+              "classes": {
+                "0": {
+                  "pixels": 5983762,
+                  "areaKm2": 4413.149829646616
+                },
+                "1": {
+                  "pixels": 36483,
+                  "areaKm2": 26.892954711678975
+                },
+                "2": {
+                  "pixels": 30191,
+                  "areaKm2": 22.260401039371654
+                },
+                "3": {
+                  "pixels": 2873,
+                  "areaKm2": 2.1177771332851423
+                },
+                "4": {
+                  "pixels": 62817,
+                  "areaKm2": 46.326929245460576
+                },
+                "5": {
+                  "pixels": 83366,
+                  "areaKm2": 61.44694625340053
+                },
+                "6": {
+                  "pixels": 15749,
+                  "areaKm2": 11.611223127745598
+                },
+                "7": {
+                  "pixels": 9414,
+                  "areaKm2": 6.940617121821366
+                },
+                "8": {
+                  "pixels": 5360,
+                  "areaKm2": 3.9514043671593218
+                },
+                "9": {
+                  "pixels": 342,
+                  "areaKm2": 0.2521541902744621
+                },
+                "10": {
+                  "pixels": 26190,
+                  "areaKm2": 19.306191787186435
+                }
+              }
+            },
+            "apiSummary": {
+              "areaKm2": 4614.256428623999,
+              "coveragePercent": 99.97378714981848,
+              "validPixels": 6256547,
+              "nodataPixels": 0,
+              "unknownClassPixels": 0,
+              "classes": [
+                {
+                  "value": 0,
+                  "label": "Not water",
+                  "color": "#ffffff",
+                  "areaKm2": 4413.149829646616,
+                  "sharePercent": 95.64162499227737,
+                  "pixels": 5983762
+                },
+                {
+                  "value": 1,
+                  "label": "Permanent",
+                  "color": "#0000dd",
+                  "areaKm2": 26.892954711678975,
+                  "sharePercent": 0.5828231509816333,
+                  "pixels": 36483
+                },
+                {
+                  "value": 2,
+                  "label": "New permanent",
+                  "color": "#22b14c",
+                  "areaKm2": 22.260401039371654,
+                  "sharePercent": 0.4824266137720882,
+                  "pixels": 30191
+                },
+                {
+                  "value": 3,
+                  "label": "Lost permanent",
+                  "color": "#d12d3e",
+                  "areaKm2": 2.1177771332851423,
+                  "sharePercent": 0.045896390156120494,
+                  "pixels": 2873
+                },
+                {
+                  "value": 4,
+                  "label": "Seasonal",
+                  "color": "#99d9ea",
+                  "areaKm2": 46.326929245460576,
+                  "sharePercent": 1.0039955507907383,
+                  "pixels": 62817
+                },
+                {
+                  "value": 5,
+                  "label": "New seasonal",
+                  "color": "#b5e61d",
+                  "areaKm2": 61.44694625340053,
+                  "sharePercent": 1.331676017661732,
+                  "pixels": 83366
+                },
+                {
+                  "value": 6,
+                  "label": "Lost seasonal",
+                  "color": "#e6a1aa",
+                  "areaKm2": 11.611223127745598,
+                  "sharePercent": 0.2516380116136749,
+                  "pixels": 15749
+                },
+                {
+                  "value": 7,
+                  "label": "Seasonal to permanent",
+                  "color": "#ff7f27",
+                  "areaKm2": 6.940617121821366,
+                  "sharePercent": 0.15041680559333592,
+                  "pixels": 9414
+                },
+                {
+                  "value": 8,
+                  "label": "Permanent to seasonal",
+                  "color": "#ffc90e",
+                  "areaKm2": 3.9514043671593218,
+                  "sharePercent": 0.08563469387282525,
+                  "pixels": 5360
+                },
+                {
+                  "value": 9,
+                  "label": "Ephemeral permanent",
+                  "color": "#7f7f7f",
+                  "areaKm2": 0.2521541902744621,
+                  "sharePercent": 0.005464676577362565,
+                  "pixels": 342
+                },
+                {
+                  "value": 10,
+                  "label": "Ephemeral seasonal",
+                  "color": "#c3c3c3",
+                  "areaKm2": 19.306191787186435,
+                  "sharePercent": 0.418403096703138,
+                  "pixels": 26190
+                }
+              ],
+              "status": "available",
+              "notes": [
+                "Class shares use only the area with valid labels in this same source.",
+                "Coverage uses valid native pixel area divided by the selected polygon area; border pixels use their centres."
+              ]
+            },
+            "matched": true
+          }
+        }
+      }
+    },
+    {
+      "territory": "post2025",
+      "unitId": "post2025:commune:19138",
+      "analysisId": "analysis-1b763b77daa73bb339431886",
+      "layers": {
+        "jrc-water-occurrence": {
+          "unit": {
+            "expectedNative": {
+              "validPixels": 492103,
+              "nodataPixels": 0,
+              "areaKm2": 361.2296009874042,
+              "mean": 0.463790968011542,
+              "min": 0,
+              "max": 89,
+              "zeroPixels": 483326,
+              "nonZeroMean": 26.00034445511798
+            },
+            "apiSummary": {
+              "mean": 0.4637909680114507,
+              "min": 0.0,
+              "max": 89.0,
+              "unit": "%",
+              "coveragePercent": 100.0,
+              "validPixels": 492103,
+              "nodataPixels": 0,
+              "invalidValuePixels": 0,
+              "areaKm2": 361.22960098740333,
+              "validAreaKm2": 361.22960098740333,
+              "status": "available",
+              "notes": [
+                "Monthly-weighted long-term frequency of observed open surface water over 1984–2024.",
+                "The mean is weighted by the native pixel area and includes valid zero values.",
+                "Coverage is the geometric source overlap times the native valid-pixel fraction. Nodata and out-of-range values are excluded.",
+                "Water occurrence describes detection frequency across the source time series, not a current water level or the share of this area covered by water on a particular date. Valid pixels where water was never detected remain in the mean."
+              ]
+            },
+            "matched": true
+          },
+          "province": {
+            "expectedNative": {
+              "validPixels": 17247248,
+              "nodataPixels": 0,
+              "areaKm2": 12687.021074972765,
+              "mean": 1.788457882928016,
+              "min": 0,
+              "max": 100,
+              "zeroPixels": 16427746,
+              "nonZeroMean": 37.638536806397376
+            },
+            "apiSummary": {
+              "mean": 1.7884578829280158,
+              "min": 0.0,
+              "max": 100.0,
+              "unit": "%",
+              "coveragePercent": 100.0,
+              "validPixels": 17247248,
+              "nodataPixels": 0,
+              "invalidValuePixels": 0,
+              "areaKm2": 12687.021074972765,
+              "validAreaKm2": 12687.021074972765,
+              "status": "available",
+              "notes": [
+                "Monthly-weighted long-term frequency of observed open surface water over 1984–2024.",
+                "The mean is weighted by the native pixel area and includes valid zero values.",
+                "Coverage is the geometric source overlap times the native valid-pixel fraction. Nodata and out-of-range values are excluded.",
+                "Water occurrence describes detection frequency across the source time series, not a current water level or the share of this area covered by water on a particular date. Valid pixels where water was never detected remain in the mean."
+              ]
+            },
+            "matched": true
+          }
+        },
+        "jrc-water-transitions": {
+          "unit": {
+            "expectedNative": {
+              "validPixels": 492103,
+              "nodataPixels": 0,
+              "areaKm2": 361.22960098740214,
+              "classes": {
+                "0": {
+                  "pixels": 484610,
+                  "areaKm2": 355.7286895793575
+                },
+                "1": {
+                  "pixels": 1064,
+                  "areaKm2": 0.7811643160202354
+                },
+                "2": {
+                  "pixels": 431,
+                  "areaKm2": 0.31637015668369084
+                },
+                "3": {
+                  "pixels": 55,
+                  "areaKm2": 0.04037931378038227
+                },
+                "4": {
+                  "pixels": 887,
+                  "areaKm2": 0.651215843190968
+                },
+                "5": {
+                  "pixels": 1405,
+                  "areaKm2": 1.031403724601254
+                },
+                "6": {
+                  "pixels": 1150,
+                  "areaKm2": 0.8442931837491691
+                },
+                "7": {
+                  "pixels": 328,
+                  "areaKm2": 0.24080851186872274
+                },
+                "8": {
+                  "pixels": 184,
+                  "areaKm2": 0.13508843776182086
+                },
+                "9": {
+                  "pixels": 5,
+                  "areaKm2": 0.003670285452373326
+                },
+                "10": {
+                  "pixels": 1984,
+                  "areaKm2": 1.4565176349360496
+                }
+              }
+            },
+            "apiSummary": {
+              "areaKm2": 361.22960098740106,
+              "coveragePercent": 100.0,
+              "validPixels": 492103,
+              "nodataPixels": 0,
+              "unknownClassPixels": 0,
+              "classes": [
+                {
+                  "value": 0,
+                  "label": "Not water",
+                  "color": "#ffffff",
+                  "areaKm2": 355.7286895793568,
+                  "sharePercent": 98.47717036671196,
+                  "pixels": 484610
+                },
+                {
+                  "value": 1,
+                  "label": "Permanent",
+                  "color": "#0000dd",
+                  "areaKm2": 0.781164316020608,
+                  "sharePercent": 0.21625146828646896,
+                  "pixels": 1064
+                },
+                {
+                  "value": 2,
+                  "label": "New permanent",
+                  "color": "#22b14c",
+                  "areaKm2": 0.316370156683594,
+                  "sharePercent": 0.08758145949800729,
+                  "pixels": 431
+                },
+                {
+                  "value": 3,
+                  "label": "Lost permanent",
+                  "color": "#d12d3e",
+                  "areaKm2": 0.04037931378047168,
+                  "sharePercent": 0.011178295928710457,
+                  "pixels": 55
+                },
+                {
+                  "value": 4,
+                  "label": "Seasonal",
+                  "color": "#99d9ea",
+                  "areaKm2": 0.6512158431906104,
+                  "sharePercent": 0.18027754132290047,
+                  "pixels": 887
+                },
+                {
+                  "value": 5,
+                  "label": "New seasonal",
+                  "color": "#b5e61d",
+                  "areaKm2": 1.031403724601388,
+                  "sharePercent": 0.2855258045802734,
+                  "pixels": 1405
+                },
+                {
+                  "value": 6,
+                  "label": "Lost seasonal",
+                  "color": "#e6a1aa",
+                  "areaKm2": 0.8442931837493256,
+                  "sharePercent": 0.23372757421913848,
+                  "pixels": 1150
+                },
+                {
+                  "value": 7,
+                  "label": "Seasonal to permanent",
+                  "color": "#ff7f27",
+                  "areaKm2": 0.24080851186875254,
+                  "sharePercent": 0.06666356002124849,
+                  "pixels": 328
+                },
+                {
+                  "value": 8,
+                  "label": "Permanent to seasonal",
+                  "color": "#ffc90e",
+                  "areaKm2": 0.13508843776167184,
+                  "sharePercent": 0.03739683497487888,
+                  "pixels": 184
+                },
+                {
+                  "value": 9,
+                  "label": "Ephemeral permanent",
+                  "color": "#7f7f7f",
+                  "areaKm2": 0.003670285452373326,
+                  "sharePercent": 0.0010160533473283486,
+                  "pixels": 5
+                },
+                {
+                  "value": 10,
+                  "label": "Ephemeral seasonal",
+                  "color": "#c3c3c3",
+                  "areaKm2": 1.4565176349354907,
+                  "sharePercent": 0.4032110411090843,
+                  "pixels": 1984
+                }
+              ],
+              "status": "available",
+              "notes": [
+                "Class shares use only the area with valid labels in this same source.",
+                "Coverage uses valid native pixel area divided by the selected polygon area; border pixels use their centres."
+              ]
+            },
+            "matched": true
+          },
+          "province": {
+            "expectedNative": {
+              "validPixels": 17247247,
+              "nodataPixels": 0,
+              "areaKm2": 12687.020341704067,
+              "classes": {
+                "0": {
+                  "pixels": 16466786,
+                  "areaKm2": 12112.886544374838
+                },
+                "1": {
+                  "pixels": 112966,
+                  "areaKm2": 83.04952868569806
+                },
+                "2": {
+                  "pixels": 56751,
+                  "areaKm2": 41.7841082612748
+                },
+                "3": {
+                  "pixels": 8635,
+                  "areaKm2": 6.3488538550207165
+                },
+                "4": {
+                  "pixels": 255039,
+                  "areaKm2": 187.64424616057778
+                },
+                "5": {
+                  "pixels": 162004,
+                  "areaKm2": 119.21820971357401
+                },
+                "6": {
+                  "pixels": 59207,
+                  "areaKm2": 43.532872977412744
+                },
+                "7": {
+                  "pixels": 23032,
+                  "areaKm2": 16.940844671917638
+                },
+                "8": {
+                  "pixels": 26021,
+                  "areaKm2": 19.126336824256562
+                },
+                "9": {
+                  "pixels": 794,
+                  "areaKm2": 0.584203115724355
+                },
+                "10": {
+                  "pixels": 76012,
+                  "areaKm2": 55.90459306377288
+                }
+              }
+            },
+            "apiSummary": {
+              "areaKm2": 12687.020341704065,
+              "coveragePercent": 100.0,
+              "validPixels": 17247247,
+              "nodataPixels": 0,
+              "unknownClassPixels": 0,
+              "classes": [
+                {
+                  "value": 0,
+                  "label": "Not water",
+                  "color": "#ffffff",
+                  "areaKm2": 12112.886544374836,
+                  "sharePercent": 95.47463642474058,
+                  "pixels": 16466786
+                },
+                {
+                  "value": 1,
+                  "label": "Permanent",
+                  "color": "#0000dd",
+                  "areaKm2": 83.04952868569806,
+                  "sharePercent": 0.654602313615769,
+                  "pixels": 112966
+                },
+                {
+                  "value": 2,
+                  "label": "New permanent",
+                  "color": "#22b14c",
+                  "areaKm2": 41.7841082612748,
+                  "sharePercent": 0.32934532408625855,
+                  "pixels": 56751
+                },
+                {
+                  "value": 3,
+                  "label": "Lost permanent",
+                  "color": "#d12d3e",
+                  "areaKm2": 6.3488538550207165,
+                  "sharePercent": 0.050042119300078035,
+                  "pixels": 8635
+                },
+                {
+                  "value": 4,
+                  "label": "Seasonal",
+                  "color": "#99d9ea",
+                  "areaKm2": 187.64424616057778,
+                  "sharePercent": 1.4790253432775233,
+                  "pixels": 255039
+                },
+                {
+                  "value": 5,
+                  "label": "New seasonal",
+                  "color": "#b5e61d",
+                  "areaKm2": 119.21820971357403,
+                  "sharePercent": 0.939686439389449,
+                  "pixels": 162004
+                },
+                {
+                  "value": 6,
+                  "label": "Lost seasonal",
+                  "color": "#e6a1aa",
+                  "areaKm2": 43.532872977412744,
+                  "sharePercent": 0.3431292124149428,
+                  "pixels": 59207
+                },
+                {
+                  "value": 7,
+                  "label": "Seasonal to permanent",
+                  "color": "#ff7f27",
+                  "areaKm2": 16.940844671917638,
+                  "sharePercent": 0.13352894703124768,
+                  "pixels": 23032
+                },
+                {
+                  "value": 8,
+                  "label": "Permanent to seasonal",
+                  "color": "#ffc90e",
+                  "areaKm2": 19.126336824256562,
+                  "sharePercent": 0.15075515218798485,
+                  "pixels": 26021
+                },
+                {
+                  "value": 9,
+                  "label": "Ephemeral permanent",
+                  "color": "#7f7f7f",
+                  "areaKm2": 0.584203115724355,
+                  "sharePercent": 0.004604730661651066,
+                  "pixels": 794
+                },
+                {
+                  "value": 10,
+                  "label": "Ephemeral seasonal",
+                  "color": "#c3c3c3",
+                  "areaKm2": 55.90459306377288,
+                  "sharePercent": 0.44064399329452025,
+                  "pixels": 76012
+                }
+              ],
+              "status": "available",
+              "notes": [
+                "Class shares use only the area with valid labels in this same source.",
+                "Coverage uses valid native pixel area divided by the selected polygon area; border pixels use their centres."
+              ]
+            },
+            "matched": true
+          }
+        }
+      }
+    }
+  ],
+  "territoryExtension": {
+    "coordinates": [
+      106.29636279651953,
+      17.61728450000004
+    ],
+    "pre2025": {
+      "layerId": "jrc-water-occurrence",
+      "coordinates": [
+        106.29636279651953,
+        17.61728450000004
+      ],
+      "observationPeriod": "1984–2024",
+      "unit": "%",
+      "valueLabel": "Water detection frequency",
+      "valueMeaning": "Monthly-weighted long-term frequency of observed open surface water over 1984–2024.",
+      "rasterKind": "continuous",
+      "value": null,
+      "status": "outside_display_boundary",
+      "note": "This location is outside Quảng Trị · pre-2025."
+    },
+    "post2025": {
+      "layerId": "jrc-water-occurrence",
+      "coordinates": [
+        106.29636279651953,
+        17.61728450000004
+      ],
+      "observationPeriod": "1984–2024",
+      "unit": "%",
+      "valueLabel": "Water detection frequency",
+      "valueMeaning": "Monthly-weighted long-term frequency of observed open surface water over 1984–2024.",
+      "rasterKind": "continuous",
+      "value": 0,
+      "status": "valid"
+    }
+  },
+  "status": "passed"
+}
